@@ -1,0 +1,432 @@
+# sent_id = STAF__55
+# text = Atëherë ne banonim ende në një apartament diku në një pallat nga zona e Varrit të Bamit dhe gjatë atyre muajve të një moskomunikimi të plotë unë s' mora vesh asgjë rreth tij , ndoshta dhe ai rreth meje .
+1	Atëherë	O	-	-
+2	ne	O	-	-
+3	banonim	O	-	-
+4	ende	O	-	-
+5	në	O	-	-
+6	një	O	-	-
+7	apartament	O	-	-
+8	diku	O	-	-
+9	në	O	-	-
+10	një	O	-	-
+11	pallat	O	-	-
+12	nga	O	-	-
+13	zona	O	-	-
+14	e	O	-	-
+15	Varrit	B-LOC	-	both
+16	të	I-LOC	-	both
+17	Bamit	I-LOC	-	both
+18	dhe	O	-	-
+19	gjatë	O	-	-
+20	atyre	O	-	-
+21	muajve	O	-	-
+22	të	O	-	-
+23	një	O	-	-
+24	moskomunikimi	O	-	-
+25	të	O	-	-
+26	plotë	O	-	-
+27	unë	O	-	-
+28	s'	O	-	-
+29	mora	O	-	-
+30	vesh	O	-	-
+31	asgjë	O	-	-
+32	rreth	O	-	-
+33	tij	O	-	-
+34	,	O	-	-
+35	ndoshta	O	-	-
+36	dhe	O	-	-
+37	ai	O	-	-
+38	rreth	O	-	-
+39	meje	O	-	-
+40	.	O	-	-
+
+# sent_id = STAF__85
+# text = Gjenerali e dinte këtë .
+1	Gjenerali	O	-	-
+2	e	O	-	-
+3	dinte	O	-	-
+4	këtë	O	-	-
+5	.	O	-	-
+
+# sent_id = STAF__99
+# text = Para se të nisej , kishte mësuar , midis të tjerash , edhe diçka për klimën e Shqipërisë .
+1	Para	O	-	-
+2	se	O	-	-
+3	të	O	-	-
+4	nisej	O	-	-
+5	,	O	-	-
+6	kishte	O	-	-
+7	mësuar	O	-	-
+8	,	O	-	-
+9	midis	O	-	-
+10	të	O	-	-
+11	tjerash	O	-	-
+12	,	O	-	-
+13	edhe	O	-	-
+14	diçka	O	-	-
+15	për	O	-	-
+16	klimën	O	-	-
+17	e	O	-	-
+18	Shqipërisë	B-LOC	-	both
+19	.	O	-	-
+
+# sent_id = STAF__154
+# text = E kuptova sakaq : ajo kishte veshur një fustan të ri dhe Ernesti po i mbërthente zinxhirin nga pas .
+1	E	O	-	-
+2	kuptova	O	-	-
+3	sakaq	O	-	-
+4	:	O	-	-
+5	ajo	O	-	-
+6	kishte	O	-	-
+7	veshur	O	-	-
+8	një	O	-	-
+9	fustan	O	-	-
+10	të	O	-	-
+11	ri	O	-	-
+12	dhe	O	-	-
+13	Ernesti	B-PER	-	both
+14	po	O	-	-
+15	i	O	-	-
+16	mbërthente	O	-	-
+17	zinxhirin	O	-	-
+18	nga	O	-	-
+19	pas	O	-	-
+20	.	O	-	-
+
+# sent_id = STAF__4
+# text = Unë i e luajta syrin dhe prisha fytyrën për të i dhënë shenjë të heshtte .
+1	Unë	O	-	-
+2	i	O	-	-
+3	e	O	-	-
+4	luajta	O	-	-
+5	syrin	O	-	-
+6	dhe	O	-	-
+7	prisha	O	-	-
+8	fytyrën	O	-	-
+9	për	O	-	-
+10	të	O	-	-
+11	i	O	-	-
+12	dhënë	O	-	-
+13	shenjë	O	-	-
+14	të	O	-	-
+15	heshtte	O	-	-
+16	.	O	-	-
+
+# sent_id = STAF__170
+# text = Befasia , që na shkakton mysafiri me pyetjen e parë shumëfishohet kur e bën pyetjen tjetër :
+1	Befasia	O	-	-
+2	,	O	-	-
+3	që	O	-	-
+4	na	O	-	-
+5	shkakton	O	-	-
+6	mysafiri	O	-	-
+7	me	O	-	-
+8	pyetjen	O	-	-
+9	e	O	-	-
+10	parë	O	-	-
+11	shumëfishohet	O	-	-
+12	kur	O	-	-
+13	e	O	-	-
+14	bën	O	-	-
+15	pyetjen	O	-	-
+16	tjetër	O	-	-
+17	:	O	-	-
+
+# sent_id = STAF__137
+# text = Gjumit mbi të .
+1	Gjumit	O	-	-
+2	mbi	O	-	-
+3	të	O	-	-
+4	.	O	-	-
+
+# sent_id = STAF__5
+# text = - Më e thirr këtu !
+1	-	O	-	-
+2	Më	O	-	-
+3	e	O	-	-
+4	thirr	O	-	-
+5	këtu	O	-	-
+6	!	O	-	-
+
+# sent_id = STAF__25
+# text = Ishte fillimi i shtatorit '99 , vjeshta e fundit e mijëvjeçarit të dytë .
+1	Ishte	O	-	-
+2	fillimi	O	-	-
+3	i	O	-	-
+4	shtatorit	O	-	-
+5	'99	O	-	-
+6	,	O	-	-
+7	vjeshta	O	-	-
+8	e	O	-	-
+9	fundit	O	-	-
+10	e	O	-	-
+11	mijëvjeçarit	O	-	-
+12	të	O	-	-
+13	dytë	O	-	-
+14	.	O	-	-
+
+# sent_id = STAF__177
+# text = Le të jetë emri që i e keni vënë bonum omen i fatit të tij të ardhshëm .
+1	Le	O	-	-
+2	të	O	-	-
+3	jetë	O	-	-
+4	emri	O	-	-
+5	që	O	-	-
+6	i	O	-	-
+7	e	O	-	-
+8	keni	O	-	-
+9	vënë	O	-	-
+10	bonum	O	-	-
+11	omen	O	-	-
+12	i	O	-	-
+13	fatit	O	-	-
+14	të	O	-	-
+15	tij	O	-	-
+16	të	O	-	-
+17	ardhshëm	O	-	-
+18	.	O	-	-
+
+# sent_id = STAF__153
+# text = Ish gruaja e tij ishte pak skiç në krahasim me pasqyrën dhe shikonte pasqyrimin e vet në pasqyrë , ndërsa Ernesti ishte pas saj , buzëqeshte dhe diç i bënte në kurriz .
+1	Ish	O	-	-
+2	gruaja	O	-	-
+3	e	O	-	-
+4	tij	O	-	-
+5	ishte	O	-	-
+6	pak	O	-	-
+7	skiç	O	-	-
+8	në	O	-	-
+9	krahasim	O	-	-
+10	me	O	-	-
+11	pasqyrën	O	-	-
+12	dhe	O	-	-
+13	shikonte	O	-	-
+14	pasqyrimin	O	-	-
+15	e	O	-	-
+16	vet	O	-	-
+17	në	O	-	-
+18	pasqyrë	O	-	-
+19	,	O	-	-
+20	ndërsa	O	-	-
+21	Ernesti	B-PER	-	both
+22	ishte	O	-	-
+23	pas	O	-	-
+24	saj	O	-	-
+25	,	O	-	-
+26	buzëqeshte	O	-	-
+27	dhe	O	-	-
+28	diç	O	-	-
+29	i	O	-	-
+30	bënte	O	-	-
+31	në	O	-	-
+32	kurriz	O	-	-
+33	.	O	-	-
+
+# sent_id = STAF__1
+# text = Ai më e kishte marrë nga xhepi kutinë e kishte filluar të pinte duhan .
+1	Ai	O	-	-
+2	më	O	-	-
+3	e	O	-	-
+4	kishte	O	-	-
+5	marrë	O	-	-
+6	nga	O	-	-
+7	xhepi	O	-	-
+8	kutinë	O	-	-
+9	e	O	-	-
+10	kishte	O	-	-
+11	filluar	O	-	-
+12	të	O	-	-
+13	pinte	O	-	-
+14	duhan	O	-	-
+15	.	O	-	-
+
+# sent_id = STAF__101
+# text = Por , edhe sikur në librin që kishte lexuar të shkruhej se në Shqipëri vjeshta ishte e thatë , atij nuk do të i dukej ky shi i papritur .
+1	Por	O	-	-
+2	,	O	-	-
+3	edhe	O	-	-
+4	sikur	O	-	-
+5	në	O	-	-
+6	librin	O	-	-
+7	që	O	-	-
+8	kishte	O	-	-
+9	lexuar	O	-	-
+10	të	O	-	-
+11	shkruhej	O	-	-
+12	se	O	-	-
+13	në	O	-	-
+14	Shqipëri	B-LOC	-	both
+15	vjeshta	O	-	-
+16	ishte	O	-	-
+17	e	O	-	-
+18	thatë	O	-	-
+19	,	O	-	-
+20	atij	O	-	-
+21	nuk	O	-	-
+22	do	O	-	-
+23	të	O	-	-
+24	i	O	-	-
+25	dukej	O	-	-
+26	ky	O	-	-
+27	shi	O	-	-
+28	i	O	-	-
+29	papritur	O	-	-
+30	.	O	-	-
+
+# sent_id = STAF__76
+# text = Isha i këputur , nuk gjeta forca të pyesja së paku ku ndodhesha , një trullosje më përpiu sërishmi , një rënie në boshllëk dhe më bëri përshtypje se kësaj radhe nuk dëgjova krisma .
+1	Isha	O	-	-
+2	i	O	-	-
+3	këputur	O	-	-
+4	,	O	-	-
+5	nuk	O	-	-
+6	gjeta	O	-	-
+7	forca	O	-	-
+8	të	O	-	-
+9	pyesja	O	-	-
+10	së	O	-	-
+11	paku	O	-	-
+12	ku	O	-	-
+13	ndodhesha	O	-	-
+14	,	O	-	-
+15	një	O	-	-
+16	trullosje	O	-	-
+17	më	O	-	-
+18	përpiu	O	-	-
+19	sërishmi	O	-	-
+20	,	O	-	-
+21	një	O	-	-
+22	rënie	O	-	-
+23	në	O	-	-
+24	boshllëk	O	-	-
+25	dhe	O	-	-
+26	më	O	-	-
+27	bëri	O	-	-
+28	përshtypje	O	-	-
+29	se	O	-	-
+30	kësaj	O	-	-
+31	radhe	O	-	-
+32	nuk	O	-	-
+33	dëgjova	O	-	-
+34	krisma	O	-	-
+35	.	O	-	-
+
+# sent_id = STAF__144_145
+# text = – Çfarë është kjo ? – pyeti instinktivisht Ernesti , ndërsa buzëqeshte .
+1	–	O	-	-
+2	Çfarë	O	-	-
+3	është	O	-	-
+4	kjo	O	-	-
+5	?	O	-	-
+6	–	O	-	-
+7	pyeti	O	-	-
+8	instinktivisht	O	-	-
+9	Ernesti	B-PER	-	both
+10	,	O	-	-
+11	ndërsa	O	-	-
+12	buzëqeshte	O	-	-
+13	.	O	-	-
+
+# sent_id = STAF__64
+# text = Kur hapa sytë dhe vura re në sytë e saj pika loti , desha të e pyesja ç' i kishte ata lot .
+1	Kur	O	-	-
+2	hapa	O	-	-
+3	sytë	O	-	-
+4	dhe	O	-	-
+5	vura	O	-	-
+6	re	O	-	-
+7	në	O	-	-
+8	sytë	O	-	-
+9	e	O	-	-
+10	saj	O	-	-
+11	pika	O	-	-
+12	loti	O	-	-
+13	,	O	-	-
+14	desha	O	-	-
+15	të	O	-	-
+16	e	O	-	-
+17	pyesja	O	-	-
+18	ç'	O	-	-
+19	i	O	-	-
+20	kishte	O	-	-
+21	ata	O	-	-
+22	lot	O	-	-
+23	.	O	-	-
+
+# sent_id = STAF__149
+# text = Atë ditë e mora vesh që meritën na e paskëshin pas ato fletët e bardha të lidhura në mënyrë profesionale .
+1	Atë	O	-	-
+2	ditë	O	-	-
+3	e	O	-	-
+4	mora	O	-	-
+5	vesh	O	-	-
+6	që	O	-	-
+7	meritën	O	-	-
+8	na	O	-	-
+9	e	O	-	-
+10	paskëshin	O	-	-
+11	pas	O	-	-
+12	ato	O	-	-
+13	fletët	O	-	-
+14	e	O	-	-
+15	bardha	O	-	-
+16	të	O	-	-
+17	lidhura	O	-	-
+18	në	O	-	-
+19	mënyrë	O	-	-
+20	profesionale	O	-	-
+21	.	O	-	-
+
+# sent_id = STAF__165
+# text = Pastaj unë nuk kisha se si të kërkoja një festë , absolutisht jo .
+1	Pastaj	O	-	-
+2	unë	O	-	-
+3	nuk	O	-	-
+4	kisha	O	-	-
+5	se	O	-	-
+6	si	O	-	-
+7	të	O	-	-
+8	kërkoja	O	-	-
+9	një	O	-	-
+10	festë	O	-	-
+11	,	O	-	-
+12	absolutisht	O	-	-
+13	jo	O	-	-
+14	.	O	-	-
+
+# sent_id = STAF__100
+# text = Gjenerali e dinte që në Shqipëri vjeshta ishte e lagësht dhe me shi .
+1	Gjenerali	O	-	-
+2	e	O	-	-
+3	dinte	O	-	-
+4	që	O	-	-
+5	në	O	-	-
+6	Shqipëri	B-LOC	-	both
+7	vjeshta	O	-	-
+8	ishte	O	-	-
+9	e	O	-	-
+10	lagësht	O	-	-
+11	dhe	O	-	-
+12	me	O	-	-
+13	shi	O	-	-
+14	.	O	-	-
+
+# sent_id = STAF__141
+# text = – Kjo është për ty , – tha , duke i i zgjatur Ernestit .
+1	–	O	-	-
+2	Kjo	O	-	-
+3	është	O	-	-
+4	për	O	-	-
+5	ty	O	-	-
+6	,	O	-	-
+7	–	O	-	-
+8	tha	O	-	-
+9	,	O	-	-
+10	duke	O	-	-
+11	i	O	-	-
+12	i	O	-	-
+13	zgjatur	O	-	-
+14	Ernestit	B-PER	-	both
+15	.	O	-	-
+

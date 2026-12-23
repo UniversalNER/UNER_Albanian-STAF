@@ -1,0 +1,372 @@
+# sent_id = STAF__150
+# text = Vizatimet vazhdonin njëri pas tjetrit dhe dora e autorit bëhej akoma edhe më e talentuar .
+1	Vizatimet	O	-	-
+2	vazhdonin	O	-	-
+3	njëri	O	-	-
+4	pas	O	-	-
+5	tjetrit	O	-	-
+6	dhe	O	-	-
+7	dora	O	-	-
+8	e	O	-	-
+9	autorit	O	-	-
+10	bëhej	O	-	-
+11	akoma	O	-	-
+12	edhe	O	-	-
+13	më	O	-	-
+14	e	O	-	-
+15	talentuar	O	-	-
+16	.	O	-	-
+
+# sent_id = STAF__72
+# text = Këtë më e përforcuan edhe fashat e mbështjella në kokë .
+1	Këtë	O	-	-
+2	më	O	-	-
+3	e	O	-	-
+4	përforcuan	O	-	-
+5	edhe	O	-	-
+6	fashat	O	-	-
+7	e	O	-	-
+8	mbështjella	O	-	-
+9	në	O	-	-
+10	kokë	O	-	-
+11	.	O	-	-
+
+# sent_id = STAF__188
+# text = Profeti përgjigjet pa shikuar kënd :
+1	Profeti	O	-	-
+2	përgjigjet	O	-	-
+3	pa	O	-	-
+4	shikuar	O	-	-
+5	kënd	O	-	-
+6	:	O	-	-
+
+# sent_id = STAF__82
+# text = Ai po vinte në Shqipëri , nga një shtet i huaj , për tërheqjen e eshtrave të ushtarëve të vrarë këtu në luftën e fundit botërore .
+1	Ai	O	-	-
+2	po	O	-	-
+3	vinte	O	-	-
+4	në	O	-	-
+5	Shqipëri	B-LOC	-	both
+6	,	O	-	-
+7	nga	O	-	-
+8	një	O	-	-
+9	shtet	O	-	-
+10	i	O	-	-
+11	huaj	O	-	-
+12	,	O	-	-
+13	për	O	-	-
+14	tërheqjen	O	-	-
+15	e	O	-	-
+16	eshtrave	O	-	-
+17	të	O	-	-
+18	ushtarëve	O	-	-
+19	të	O	-	-
+20	vrarë	O	-	-
+21	këtu	O	-	-
+22	në	O	-	-
+23	luftën	O	-	-
+24	e	O	-	-
+25	fundit	O	-	-
+26	botërore	O	-	-
+27	.	O	-	-
+
+# sent_id = STAF__108
+# text = Herë pas here dukeshin djem e vajza që kalonin përmes sallonit në tavernë dhe anasjelltas .
+1	Herë	O	-	-
+2	pas	O	-	-
+3	here	O	-	-
+4	dukeshin	O	-	-
+5	djem	O	-	-
+6	e	O	-	-
+7	vajza	O	-	-
+8	që	O	-	-
+9	kalonin	O	-	-
+10	përmes	O	-	-
+11	sallonit	O	-	-
+12	në	O	-	-
+13	tavernë	O	-	-
+14	dhe	O	-	-
+15	anasjelltas	O	-	-
+16	.	O	-	-
+
+# sent_id = STAF__152
+# text = Më tërhoqi vëmendjen njëra ku ata ishin para pasqyrës në korridor .
+1	Më	O	-	-
+2	tërhoqi	O	-	-
+3	vëmendjen	O	-	-
+4	njëra	O	-	-
+5	ku	O	-	-
+6	ata	O	-	-
+7	ishin	O	-	-
+8	para	O	-	-
+9	pasqyrës	O	-	-
+10	në	O	-	-
+11	korridor	O	-	-
+12	.	O	-	-
+
+# sent_id = STAF__175
+# text = Mendja e kujt flet me gojën e tij ?
+1	Mendja	O	-	-
+2	e	O	-	-
+3	kujt	O	-	-
+4	flet	O	-	-
+5	me	O	-	-
+6	gojën	O	-	-
+7	e	O	-	-
+8	tij	O	-	-
+9	?	O	-	-
+
+# sent_id = STAF__9
+# text = Kur nuk ke se ç' bën , merresh me thashetheme grash .
+1	Kur	O	-	-
+2	nuk	O	-	-
+3	ke	O	-	-
+4	se	O	-	-
+5	ç'	O	-	-
+6	bën	O	-	-
+7	,	O	-	-
+8	merresh	O	-	-
+9	me	O	-	-
+10	thashetheme	O	-	-
+11	grash	O	-	-
+12	.	O	-	-
+
+# sent_id = STAF__133
+# text = Mjafton me i mbyllë veshët me dyllë a pambuk .
+1	Mjafton	O	-	-
+2	me	O	-	-
+3	i	O	-	-
+4	mbyllë	O	-	-
+5	veshët	O	-	-
+6	me	O	-	-
+7	dyllë	O	-	-
+8	a	O	-	-
+9	pambuk	O	-	-
+10	.	O	-	-
+
+# sent_id = STAF__104
+# text = Gjenerali porositi raki .
+1	Gjenerali	O	-	-
+2	porositi	O	-	-
+3	raki	O	-	-
+4	.	O	-	-
+
+# sent_id = STAF__112
+# text = Ata përsëritën të njëjtat fjalë që kishin thënë dhjetëra herë në ditët e mërzitshme të udhëtimit , hamendjet se a do t' i i dilnin mbanë kësaj pune brenda vitit , siç ishte parashikuar , vështirësitë e papritura , keqësimet e befta të motit .
+1	Ata	O	-	-
+2	përsëritën	O	-	-
+3	të	O	-	-
+4	njëjtat	O	-	-
+5	fjalë	O	-	-
+6	që	O	-	-
+7	kishin	O	-	-
+8	thënë	O	-	-
+9	dhjetëra	O	-	-
+10	herë	O	-	-
+11	në	O	-	-
+12	ditët	O	-	-
+13	e	O	-	-
+14	mërzitshme	O	-	-
+15	të	O	-	-
+16	udhëtimit	O	-	-
+17	,	O	-	-
+18	hamendjet	O	-	-
+19	se	O	-	-
+20	a	O	-	-
+21	do	O	-	-
+22	t'	O	-	-
+23	i	O	-	-
+24	i	O	-	-
+25	dilnin	O	-	-
+26	mbanë	O	-	-
+27	kësaj	O	-	-
+28	pune	O	-	-
+29	brenda	O	-	-
+30	vitit	O	-	-
+31	,	O	-	-
+32	siç	O	-	-
+33	ishte	O	-	-
+34	parashikuar	O	-	-
+35	,	O	-	-
+36	vështirësitë	O	-	-
+37	e	O	-	-
+38	papritura	O	-	-
+39	,	O	-	-
+40	keqësimet	O	-	-
+41	e	O	-	-
+42	befta	O	-	-
+43	të	O	-	-
+44	motit	O	-	-
+45	.	O	-	-
+
+# sent_id = STAF__84
+# text = Pra , ishte vjeshtë dhe shiu kishte kohën e tij .
+1	Pra	O	-	-
+2	,	O	-	-
+3	ishte	O	-	-
+4	vjeshtë	O	-	-
+5	dhe	O	-	-
+6	shiu	O	-	-
+7	kishte	O	-	-
+8	kohën	O	-	-
+9	e	O	-	-
+10	tij	O	-	-
+11	.	O	-	-
+
+# sent_id = STAF__193
+# text = Mysafiri e vazhdon përgjigjen :
+1	Mysafiri	O	-	-
+2	e	O	-	-
+3	vazhdon	O	-	-
+4	përgjigjen	O	-	-
+5	:	O	-	-
+
+# sent_id = STAF__192
+# text = Kush je ti ?
+1	Kush	O	-	-
+2	je	O	-	-
+3	ti	O	-	-
+4	?	O	-	-
+
+# sent_id = STAF__155
+# text = Ishte pa dyshim dhe skica më e bukur e koleksionit .
+1	Ishte	O	-	-
+2	pa	O	-	-
+3	dyshim	O	-	-
+4	dhe	O	-	-
+5	skica	O	-	-
+6	më	O	-	-
+7	e	O	-	-
+8	bukur	O	-	-
+9	e	O	-	-
+10	koleksionit	O	-	-
+11	.	O	-	-
+
+# sent_id = STAF__50
+# text = Pavarësisht lajthitjes , pohoj pa mëdyshje se burgu dhe çmendina ime njëherazi aktualisht është shtëpia e timeti .
+1	Pavarësisht	O	-	-
+2	lajthitjes	O	-	-
+3	,	O	-	-
+4	pohoj	O	-	-
+5	pa	O	-	-
+6	mëdyshje	O	-	-
+7	se	O	-	-
+8	burgu	O	-	-
+9	dhe	O	-	-
+10	çmendina	O	-	-
+11	ime	O	-	-
+12	njëherazi	O	-	-
+13	aktualisht	O	-	-
+14	është	O	-	-
+15	shtëpia	O	-	-
+16	e	O	-	-
+17	timeti	O	-	-
+18	.	O	-	-
+
+# sent_id = STAF__28
+# text = Njerëzve nuk u intereson më asgjë .
+1	Njerëzve	O	-	-
+2	nuk	O	-	-
+3	u	O	-	-
+4	intereson	O	-	-
+5	më	O	-	-
+6	asgjë	O	-	-
+7	.	O	-	-
+
+# sent_id = STAF__160
+# text = Por , dajë Berti , pasi gjerbi edhe gllënjkën e fundit të verës dhe uli gotën e qelqtë mbi tryezë , tha se , tekefundit , nuk ishte një ide e keqe dhe se nuk do u kushtonte asgjë , nëse e mbanin parasysh si një mundësi .
+1	Por	O	-	-
+2	,	O	-	-
+3	dajë	O	-	-
+4	Berti	B-PER	-	both
+5	,	O	-	-
+6	pasi	O	-	-
+7	gjerbi	O	-	-
+8	edhe	O	-	-
+9	gllënjkën	O	-	-
+10	e	O	-	-
+11	fundit	O	-	-
+12	të	O	-	-
+13	verës	O	-	-
+14	dhe	O	-	-
+15	uli	O	-	-
+16	gotën	O	-	-
+17	e	O	-	-
+18	qelqtë	O	-	-
+19	mbi	O	-	-
+20	tryezë	O	-	-
+21	,	O	-	-
+22	tha	O	-	-
+23	se	O	-	-
+24	,	O	-	-
+25	tekefundit	O	-	-
+26	,	O	-	-
+27	nuk	O	-	-
+28	ishte	O	-	-
+29	një	O	-	-
+30	ide	O	-	-
+31	e	O	-	-
+32	keqe	O	-	-
+33	dhe	O	-	-
+34	se	O	-	-
+35	nuk	O	-	-
+36	do	O	-	-
+37	u	O	-	-
+38	kushtonte	O	-	-
+39	asgjë	O	-	-
+40	,	O	-	-
+41	nëse	O	-	-
+42	e	O	-	-
+43	mbanin	O	-	-
+44	parasysh	O	-	-
+45	si	O	-	-
+46	një	O	-	-
+47	mundësi	O	-	-
+48	.	O	-	-
+
+# sent_id = STAF__189
+# text = – Asnjeri s' më ka thënë !
+1	–	O	-	-
+2	Asnjeri	O	-	-
+3	s'	O	-	-
+4	më	O	-	-
+5	ka	O	-	-
+6	thënë	O	-	-
+7	!	O	-	-
+
+# sent_id = STAF__159
+# text = Kur unë i dhashë zë asaj dëshire , mami vuri buzën në gaz dhe , duke harkuar vetullën e majtë , më kujtoi se , tashmë , nuk isha më një fëmijë .
+1	Kur	O	-	-
+2	unë	O	-	-
+3	i	O	-	-
+4	dhashë	O	-	-
+5	zë	O	-	-
+6	asaj	O	-	-
+7	dëshire	O	-	-
+8	,	O	-	-
+9	mami	O	-	-
+10	vuri	O	-	-
+11	buzën	O	-	-
+12	në	O	-	-
+13	gaz	O	-	-
+14	dhe	O	-	-
+15	,	O	-	-
+16	duke	O	-	-
+17	harkuar	O	-	-
+18	vetullën	O	-	-
+19	e	O	-	-
+20	majtë	O	-	-
+21	,	O	-	-
+22	më	O	-	-
+23	kujtoi	O	-	-
+24	se	O	-	-
+25	,	O	-	-
+26	tashmë	O	-	-
+27	,	O	-	-
+28	nuk	O	-	-
+29	isha	O	-	-
+30	më	O	-	-
+31	një	O	-	-
+32	fëmijë	O	-	-
+33	.	O	-	-
+

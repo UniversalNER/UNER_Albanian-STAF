@@ -1,0 +1,3359 @@
+# sent_id = STAF__46
+# text = Prej kohësh unë kam patur punë edhe me policinë , edhe me mjekët , por nuk jam mbyllur ndonjëherë as në burg , as në çmendinë .
+1	Prej	O	-	-
+2	kohësh	O	-	-
+3	unë	O	-	-
+4	kam	O	-	-
+5	patur	O	-	-
+6	punë	O	-	-
+7	edhe	O	-	-
+8	me	O	-	-
+9	policinë	O	-	-
+10	,	O	-	-
+11	edhe	O	-	-
+12	me	O	-	-
+13	mjekët	O	-	-
+14	,	O	-	-
+15	por	O	-	-
+16	nuk	O	-	-
+17	jam	O	-	-
+18	mbyllur	O	-	-
+19	ndonjëherë	O	-	-
+20	as	O	-	-
+21	në	O	-	-
+22	burg	O	-	-
+23	,	O	-	-
+24	as	O	-	-
+25	në	O	-	-
+26	çmendinë	O	-	-
+27	.	O	-	-
+
+# sent_id = STAF__131
+# text = Lojna fëmijësh .
+1	Lojna	O	-	-
+2	fëmijësh	O	-	-
+3	.	O	-	-
+
+# sent_id = STAF__197
+# text = Nëna çuditet pse babain nuk e kapin të dridhura !
+1	Nëna	O	-	-
+2	çuditet	O	-	-
+3	pse	O	-	-
+4	babain	O	-	-
+5	nuk	O	-	-
+6	e	O	-	-
+7	kapin	O	-	-
+8	të	O	-	-
+9	dridhura	O	-	-
+10	!	O	-	-
+
+# sent_id = STAF__41
+# text = Por unë e kam fjalën për tjetër heshtje , atë të frikshmen , të njerëzve .
+1	Por	O	-	-
+2	unë	O	-	-
+3	e	O	-	-
+4	kam	O	-	-
+5	fjalën	O	-	-
+6	për	O	-	-
+7	tjetër	O	-	-
+8	heshtje	O	-	-
+9	,	O	-	-
+10	atë	O	-	-
+11	të	O	-	-
+12	frikshmen	O	-	-
+13	,	O	-	-
+14	të	O	-	-
+15	njerëzve	O	-	-
+16	.	O	-	-
+
+# sent_id = STAF__116
+# text = Prifti pinte kakao i qetë , duke e mbajtur kupën me dy gishtat e gjatë .
+1	Prifti	O	-	-
+2	pinte	O	-	-
+3	kakao	O	-	-
+4	i	O	-	-
+5	qetë	O	-	-
+6	,	O	-	-
+7	duke	O	-	-
+8	e	O	-	-
+9	mbajtur	O	-	-
+10	kupën	O	-	-
+11	me	O	-	-
+12	dy	O	-	-
+13	gishtat	O	-	-
+14	e	O	-	-
+15	gjatë	O	-	-
+16	.	O	-	-
+
+# sent_id = STAF__130
+# text = Asgja nuk janë në krahasim me joshjen e borës së bardhë .
+1	Asgja	O	-	-
+2	nuk	O	-	-
+3	janë	O	-	-
+4	në	O	-	-
+5	krahasim	O	-	-
+6	me	O	-	-
+7	joshjen	O	-	-
+8	e	O	-	-
+9	borës	O	-	-
+10	së	O	-	-
+11	bardhë	O	-	-
+12	.	O	-	-
+
+# sent_id = STAF__74
+# text = Mbaja mend vetëm një shkrepëtimë në dy pikat e kundërta të një segmenti të errët midis zgjimit tim dhe çastit të fundit para humbjes së vetëdijes .
+1	Mbaja	O	-	-
+2	mend	O	-	-
+3	vetëm	O	-	-
+4	një	O	-	-
+5	shkrepëtimë	O	-	-
+6	në	O	-	-
+7	dy	O	-	-
+8	pikat	O	-	-
+9	e	O	-	-
+10	kundërta	O	-	-
+11	të	O	-	-
+12	një	O	-	-
+13	segmenti	O	-	-
+14	të	O	-	-
+15	errët	O	-	-
+16	midis	O	-	-
+17	zgjimit	O	-	-
+18	tim	O	-	-
+19	dhe	O	-	-
+20	çastit	O	-	-
+21	të	O	-	-
+22	fundit	O	-	-
+23	para	O	-	-
+24	humbjes	O	-	-
+25	së	O	-	-
+26	vetëdijes	O	-	-
+27	.	O	-	-
+
+# sent_id = STAF__21
+# text = - Kanë filluar , kanë filluar të i rehabilitojnë , - qeshi dhe ai .
+1	-	O	-	-
+2	Kanë	O	-	-
+3	filluar	O	-	-
+4	,	O	-	-
+5	kanë	O	-	-
+6	filluar	O	-	-
+7	të	O	-	-
+8	i	O	-	-
+9	rehabilitojnë	O	-	-
+10	,	O	-	-
+11	-	O	-	-
+12	qeshi	O	-	-
+13	dhe	O	-	-
+14	ai	O	-	-
+15	.	O	-	-
+
+# sent_id = STAF__56
+# text = Kjo e fundit ka të ngjarë të mos jetë e vërtetë .
+1	Kjo	O	-	-
+2	e	O	-	-
+3	fundit	O	-	-
+4	ka	O	-	-
+5	të	O	-	-
+6	ngjarë	O	-	-
+7	të	O	-	-
+8	mos	O	-	-
+9	jetë	O	-	-
+10	e	O	-	-
+11	vërtetë	O	-	-
+12	.	O	-	-
+
+# sent_id = STAF__102
+# text = Përkundrazi .
+1	Përkundrazi	O	-	-
+2	.	O	-	-
+
+# sent_id = STAF__124
+# text = Edhe nëse energjitë të bjerren njena mbas tjetrës . .
+1	Edhe	O	-	-
+2	nëse	O	-	-
+3	energjitë	O	-	-
+4	të	O	-	-
+5	bjerren	O	-	-
+6	njena	O	-	-
+7	mbas	O	-	-
+8	tjetrës	O	-	-
+9	.	O	-	-
+10	.	O	-	-
+
+# sent_id = STAF__168
+# text = Kënd ka takuar para se të hynte në shtëpinë tonë ?
+1	Kënd	O	-	-
+2	ka	O	-	-
+3	takuar	O	-	-
+4	para	O	-	-
+5	se	O	-	-
+6	të	O	-	-
+7	hynte	O	-	-
+8	në	O	-	-
+9	shtëpinë	O	-	-
+10	tonë	O	-	-
+11	?	O	-	-
+
+# sent_id = STAF__196
+# text = Sot në mëngjes ishte në Tibet , besoj të kesh dëgjuar për atë vend , ku një njeri i sundon si do vetë , të gjithë njerëzit e tjerë , si të mos ishin njerëz , e sot në mbrëmje është kthyer në Vajazan , ku disa njerëz të huaj e të vendit i sundojnë njerëzit e tjerë , si të ishin rrogëtarë të tyre !
+1	Sot	O	-	-
+2	në	O	-	-
+3	mëngjes	O	-	-
+4	ishte	O	-	-
+5	në	O	-	-
+6	Tibet	B-LOC	-	both
+7	,	O	-	-
+8	besoj	O	-	-
+9	të	O	-	-
+10	kesh	O	-	-
+11	dëgjuar	O	-	-
+12	për	O	-	-
+13	atë	O	-	-
+14	vend	O	-	-
+15	,	O	-	-
+16	ku	O	-	-
+17	një	O	-	-
+18	njeri	O	-	-
+19	i	O	-	-
+20	sundon	O	-	-
+21	si	O	-	-
+22	do	O	-	-
+23	vetë	O	-	-
+24	,	O	-	-
+25	të	O	-	-
+26	gjithë	O	-	-
+27	njerëzit	O	-	-
+28	e	O	-	-
+29	tjerë	O	-	-
+30	,	O	-	-
+31	si	O	-	-
+32	të	O	-	-
+33	mos	O	-	-
+34	ishin	O	-	-
+35	njerëz	O	-	-
+36	,	O	-	-
+37	e	O	-	-
+38	sot	O	-	-
+39	në	O	-	-
+40	mbrëmje	O	-	-
+41	është	O	-	-
+42	kthyer	O	-	-
+43	në	O	-	-
+44	Vajazan	B-LOC	-	both
+45	,	O	-	-
+46	ku	O	-	-
+47	disa	O	-	-
+48	njerëz	O	-	-
+49	të	O	-	-
+50	huaj	O	-	-
+51	e	O	-	-
+52	të	O	-	-
+53	vendit	O	-	-
+54	i	O	-	-
+55	sundojnë	O	-	-
+56	njerëzit	O	-	-
+57	e	O	-	-
+58	tjerë	O	-	-
+59	,	O	-	-
+60	si	O	-	-
+61	të	O	-	-
+62	ishin	O	-	-
+63	rrogëtarë	O	-	-
+64	të	O	-	-
+65	tyre	O	-	-
+66	!	O	-	-
+
+# sent_id = STAF__62
+# text = Dizi është grua e bukur , jashtëzakonisht e bukur , e re , nja njëzet vjet më e re se im atë , me lëkurë tepër të bardhë e tipare të zeshkëta , flet me zë të ulët si të ketë frikë mos bezdisë njeri .
+1	Dizi	B-PER	-	both
+2	është	O	-	-
+3	grua	O	-	-
+4	e	O	-	-
+5	bukur	O	-	-
+6	,	O	-	-
+7	jashtëzakonisht	O	-	-
+8	e	O	-	-
+9	bukur	O	-	-
+10	,	O	-	-
+11	e	O	-	-
+12	re	O	-	-
+13	,	O	-	-
+14	nja	O	-	-
+15	njëzet	O	-	-
+16	vjet	O	-	-
+17	më	O	-	-
+18	e	O	-	-
+19	re	O	-	-
+20	se	O	-	-
+21	im	O	-	-
+22	atë	O	-	-
+23	,	O	-	-
+24	me	O	-	-
+25	lëkurë	O	-	-
+26	tepër	O	-	-
+27	të	O	-	-
+28	bardhë	O	-	-
+29	e	O	-	-
+30	tipare	O	-	-
+31	të	O	-	-
+32	zeshkëta	O	-	-
+33	,	O	-	-
+34	flet	O	-	-
+35	me	O	-	-
+36	zë	O	-	-
+37	të	O	-	-
+38	ulët	O	-	-
+39	si	O	-	-
+40	të	O	-	-
+41	ketë	O	-	-
+42	frikë	O	-	-
+43	mos	O	-	-
+44	bezdisë	O	-	-
+45	njeri	O	-	-
+46	.	O	-	-
+
+# sent_id = STAF__44
+# text = Këta , nga ana e tyre , shpallin se cilët pjesëtarë të shoqërisë konsiderohen normalë , cilët damkosen me vulën e rrezikshmërisë shoqërore , cilët përfshihen e cilët përjashtohen , cilët mbahen mbyllur në burgje e cilët nëpër çmendina .
+1	Këta	O	-	-
+2	,	O	-	-
+3	nga	O	-	-
+4	ana	O	-	-
+5	e	O	-	-
+6	tyre	O	-	-
+7	,	O	-	-
+8	shpallin	O	-	-
+9	se	O	-	-
+10	cilët	O	-	-
+11	pjesëtarë	O	-	-
+12	të	O	-	-
+13	shoqërisë	O	-	-
+14	konsiderohen	O	-	-
+15	normalë	O	-	-
+16	,	O	-	-
+17	cilët	O	-	-
+18	damkosen	O	-	-
+19	me	O	-	-
+20	vulën	O	-	-
+21	e	O	-	-
+22	rrezikshmërisë	O	-	-
+23	shoqërore	O	-	-
+24	,	O	-	-
+25	cilët	O	-	-
+26	përfshihen	O	-	-
+27	e	O	-	-
+28	cilët	O	-	-
+29	përjashtohen	O	-	-
+30	,	O	-	-
+31	cilët	O	-	-
+32	mbahen	O	-	-
+33	mbyllur	O	-	-
+34	në	O	-	-
+35	burgje	O	-	-
+36	e	O	-	-
+37	cilët	O	-	-
+38	nëpër	O	-	-
+39	çmendina	O	-	-
+40	.	O	-	-
+
+# sent_id = STAF__186
+# text = – Ku e di ti sa gishtërinjtë i ka nipi im në këmbën e djathtë kur nuk e ke parë ?
+1	–	O	-	-
+2	Ku	O	-	-
+3	e	O	-	-
+4	di	O	-	-
+5	ti	O	-	-
+6	sa	O	-	-
+7	gishtërinjtë	O	-	-
+8	i	O	-	-
+9	ka	O	-	-
+10	nipi	O	-	-
+11	im	O	-	-
+12	në	O	-	-
+13	këmbën	O	-	-
+14	e	O	-	-
+15	djathtë	O	-	-
+16	kur	O	-	-
+17	nuk	O	-	-
+18	e	O	-	-
+19	ke	O	-	-
+20	parë	O	-	-
+21	?	O	-	-
+
+# sent_id = STAF__88
+# text = Pyeti persëri veten gjenerali , pa i i hequr sytë .
+1	Pyeti	O	-	-
+2	persëri	O	-	-
+3	veten	O	-	-
+4	gjenerali	O	-	-
+5	,	O	-	-
+6	pa	O	-	-
+7	i	O	-	-
+8	i	O	-	-
+9	hequr	O	-	-
+10	sytë	O	-	-
+11	.	O	-	-
+
+# sent_id = STAF__15
+# text = Bashkë me të e zbulova Hadin .
+1	Bashkë	O	-	-
+2	me	O	-	-
+3	të	O	-	-
+4	e	O	-	-
+5	zbulova	O	-	-
+6	Hadin	B-PER	-	both
+7	.	O	-	-
+
+# sent_id = STAF__121
+# text = Për asnjë shkak , për asnjë arsye .
+1	Për	O	-	-
+2	asnjë	O	-	-
+3	shkak	O	-	-
+4	,	O	-	-
+5	për	O	-	-
+6	asnjë	O	-	-
+7	arsye	O	-	-
+8	.	O	-	-
+
+# sent_id = STAF__90
+# text = - Besoj se do të e gjejmë .
+1	-	O	-	-
+2	Besoj	O	-	-
+3	se	O	-	-
+4	do	O	-	-
+5	të	O	-	-
+6	e	O	-	-
+7	gjejmë	O	-	-
+8	.	O	-	-
+
+# sent_id = STAF__42
+# text = Këto rrethana vënë në dyshim natyrën reale të gjendjes sime brenda gjendjes së jashtëzakonshme të shoqërisë .
+1	Këto	O	-	-
+2	rrethana	O	-	-
+3	vënë	O	-	-
+4	në	O	-	-
+5	dyshim	O	-	-
+6	natyrën	O	-	-
+7	reale	O	-	-
+8	të	O	-	-
+9	gjendjes	O	-	-
+10	sime	O	-	-
+11	brenda	O	-	-
+12	gjendjes	O	-	-
+13	së	O	-	-
+14	jashtëzakonshme	O	-	-
+15	të	O	-	-
+16	shoqërisë	O	-	-
+17	.	O	-	-
+
+# sent_id = STAF__181
+# text = Lumturi e papërsëritshme !
+1	Lumturi	O	-	-
+2	e	O	-	-
+3	papërsëritshme	O	-	-
+4	!	O	-	-
+
+# sent_id = STAF__8
+# text = - Më mirë në luftë , se në mërzi !
+1	-	O	-	-
+2	Më	O	-	-
+3	mirë	O	-	-
+4	në	O	-	-
+5	luftë	O	-	-
+6	,	O	-	-
+7	se	O	-	-
+8	në	O	-	-
+9	mërzi	O	-	-
+10	!	O	-	-
+
+# sent_id = STAF__47
+# text = Sa më shumë e vras mendjen , sa më fort torturohem për formulimin e një shpjegimi të arsyeshëm të statusit ku ndodhem , aq më e qartë bëhet për mua se gjithçka është shprehje e pakundërshtueshme e gjendjes sime edhe në burg , edhe në çmendinë .
+1	Sa	O	-	-
+2	më	O	-	-
+3	shumë	O	-	-
+4	e	O	-	-
+5	vras	O	-	-
+6	mendjen	O	-	-
+7	,	O	-	-
+8	sa	O	-	-
+9	më	O	-	-
+10	fort	O	-	-
+11	torturohem	O	-	-
+12	për	O	-	-
+13	formulimin	O	-	-
+14	e	O	-	-
+15	një	O	-	-
+16	shpjegimi	O	-	-
+17	të	O	-	-
+18	arsyeshëm	O	-	-
+19	të	O	-	-
+20	statusit	O	-	-
+21	ku	O	-	-
+22	ndodhem	O	-	-
+23	,	O	-	-
+24	aq	O	-	-
+25	më	O	-	-
+26	e	O	-	-
+27	qartë	O	-	-
+28	bëhet	O	-	-
+29	për	O	-	-
+30	mua	O	-	-
+31	se	O	-	-
+32	gjithçka	O	-	-
+33	është	O	-	-
+34	shprehje	O	-	-
+35	e	O	-	-
+36	pakundërshtueshme	O	-	-
+37	e	O	-	-
+38	gjendjes	O	-	-
+39	sime	O	-	-
+40	edhe	O	-	-
+41	në	O	-	-
+42	burg	O	-	-
+43	,	O	-	-
+44	edhe	O	-	-
+45	në	O	-	-
+46	çmendinë	O	-	-
+47	.	O	-	-
+
+# sent_id = STAF__63
+# text = Kur hapa sytë dhe e pashë sipër meje , desha të i ulërija ( përsëri ulërimë . . . ! ) , të i thoja të largohej , të më linte të qetë .
+1	Kur	O	-	-
+2	hapa	O	-	-
+3	sytë	O	-	-
+4	dhe	O	-	-
+5	e	O	-	-
+6	pashë	O	-	-
+7	sipër	O	-	-
+8	meje	O	-	-
+9	,	O	-	-
+10	desha	O	-	-
+11	të	O	-	-
+12	i	O	-	-
+13	ulërija	O	-	-
+14	(	O	-	-
+15	përsëri	O	-	-
+16	ulërimë	O	-	-
+17	.	O	-	-
+18	.	O	-	-
+19	.	O	-	-
+20	!	O	-	-
+21	)	O	-	-
+22	,	O	-	-
+23	të	O	-	-
+24	i	O	-	-
+25	thoja	O	-	-
+26	të	O	-	-
+27	largohej	O	-	-
+28	,	O	-	-
+29	të	O	-	-
+30	më	O	-	-
+31	linte	O	-	-
+32	të	O	-	-
+33	qetë	O	-	-
+34	.	O	-	-
+
+# sent_id = STAF__36
+# text = Nuk shqetësohem po të më quajnë të çmendur , nuk është as turp , as diçka e rrallë të jesh i çmendur .
+1	Nuk	O	-	-
+2	shqetësohem	O	-	-
+3	po	O	-	-
+4	të	O	-	-
+5	më	O	-	-
+6	quajnë	O	-	-
+7	të	O	-	-
+8	çmendur	O	-	-
+9	,	O	-	-
+10	nuk	O	-	-
+11	është	O	-	-
+12	as	O	-	-
+13	turp	O	-	-
+14	,	O	-	-
+15	as	O	-	-
+16	diçka	O	-	-
+17	e	O	-	-
+18	rrallë	O	-	-
+19	të	O	-	-
+20	jesh	O	-	-
+21	i	O	-	-
+22	çmendur	O	-	-
+23	.	O	-	-
+
+# sent_id = STAF__94
+# text = Ç' ka bërë me të venë e tij ?
+1	Ç'	O	-	-
+2	ka	O	-	-
+3	bërë	O	-	-
+4	me	O	-	-
+5	të	O	-	-
+6	venë	O	-	-
+7	e	O	-	-
+8	tij	O	-	-
+9	?	O	-	-
+
+# sent_id = STAF__33
+# text = Mirëpo kjo është e tmerrshme .
+1	Mirëpo	O	-	-
+2	kjo	O	-	-
+3	është	O	-	-
+4	e	O	-	-
+5	tmerrshme	O	-	-
+6	.	O	-	-
+
+# sent_id = STAF__161
+# text = Edhe dy ditë mungonin nga ditëlindja ime .
+1	Edhe	O	-	-
+2	dy	O	-	-
+3	ditë	O	-	-
+4	mungonin	O	-	-
+5	nga	O	-	-
+6	ditëlindja	O	-	-
+7	ime	O	-	-
+8	.	O	-	-
+
+# sent_id = STAF__70
+# text = Dhimbjet dëshmonin realitetin , domethënë unë vazhdoja të jetoja dhe rruga për te Linda më qe mbyllur .
+1	Dhimbjet	O	-	-
+2	dëshmonin	O	-	-
+3	realitetin	O	-	-
+4	,	O	-	-
+5	domethënë	O	-	-
+6	unë	O	-	-
+7	vazhdoja	O	-	-
+8	të	O	-	-
+9	jetoja	O	-	-
+10	dhe	O	-	-
+11	rruga	O	-	-
+12	për	O	-	-
+13	te	O	-	-
+14	Linda	B-PER	-	both
+15	më	O	-	-
+16	qe	O	-	-
+17	mbyllur	O	-	-
+18	.	O	-	-
+
+# sent_id = STAF__171
+# text = – Foshnja ka lindur me gjashtë gishtërinj në këmbën e djathtë , apo jo ?
+1	–	O	-	-
+2	Foshnja	O	-	-
+3	ka	O	-	-
+4	lindur	O	-	-
+5	me	O	-	-
+6	gjashtë	O	-	-
+7	gishtërinj	O	-	-
+8	në	O	-	-
+9	këmbën	O	-	-
+10	e	O	-	-
+11	djathtë	O	-	-
+12	,	O	-	-
+13	apo	O	-	-
+14	jo	O	-	-
+15	?	O	-	-
+
+# sent_id = STAF__43
+# text = Dua të them statusin që më kanë caktuar e këtu kam parasysh llumin moral , i cili , pasi kalon nëpër një numër filtrash okultë , përfundon në lenten e mjekëve dhe policisë .
+1	Dua	O	-	-
+2	të	O	-	-
+3	them	O	-	-
+4	statusin	O	-	-
+5	që	O	-	-
+6	më	O	-	-
+7	kanë	O	-	-
+8	caktuar	O	-	-
+9	e	O	-	-
+10	këtu	O	-	-
+11	kam	O	-	-
+12	parasysh	O	-	-
+13	llumin	O	-	-
+14	moral	O	-	-
+15	,	O	-	-
+16	i	O	-	-
+17	cili	O	-	-
+18	,	O	-	-
+19	pasi	O	-	-
+20	kalon	O	-	-
+21	nëpër	O	-	-
+22	një	O	-	-
+23	numër	O	-	-
+24	filtrash	O	-	-
+25	okultë	O	-	-
+26	,	O	-	-
+27	përfundon	O	-	-
+28	në	O	-	-
+29	lenten	O	-	-
+30	e	O	-	-
+31	mjekëve	O	-	-
+32	dhe	O	-	-
+33	policisë	O	-	-
+34	.	O	-	-
+
+# sent_id = STAF__26
+# text = Sipas dëshirës , e mira dhe e keqja marrin kuptime relative .
+1	Sipas	O	-	-
+2	dëshirës	O	-	-
+3	,	O	-	-
+4	e	O	-	-
+5	mira	O	-	-
+6	dhe	O	-	-
+7	e	O	-	-
+8	keqja	O	-	-
+9	marrin	O	-	-
+10	kuptime	O	-	-
+11	relative	O	-	-
+12	.	O	-	-
+
+# sent_id = STAF__13
+# text = Hadi më u shfaq atë ditë , kur gatiteshim të dilnim nga shtëpia me Margën për të vajtur në spital dhe unë po ndihesha si lëkurë qeni .
+1	Hadi	B-PER	-	both
+2	më	O	-	-
+3	u	O	-	-
+4	shfaq	O	-	-
+5	atë	O	-	-
+6	ditë	O	-	-
+7	,	O	-	-
+8	kur	O	-	-
+9	gatiteshim	O	-	-
+10	të	O	-	-
+11	dilnim	O	-	-
+12	nga	O	-	-
+13	shtëpia	O	-	-
+14	me	O	-	-
+15	Margën	B-PER	-	both
+16	për	O	-	-
+17	të	O	-	-
+18	vajtur	O	-	-
+19	në	O	-	-
+20	spital	O	-	-
+21	dhe	O	-	-
+22	unë	O	-	-
+23	po	O	-	-
+24	ndihesha	O	-	-
+25	si	O	-	-
+26	lëkurë	O	-	-
+27	qeni	O	-	-
+28	.	O	-	-
+
+# sent_id = STAF__185
+# text = Babai bie zëshëm shahadet e , pastaj , e pyet :
+1	Babai	O	-	-
+2	bie	O	-	-
+3	zëshëm	O	-	-
+4	shahadet	O	-	-
+5	e	O	-	-
+6	,	O	-	-
+7	pastaj	O	-	-
+8	,	O	-	-
+9	e	O	-	-
+10	pyet	O	-	-
+11	:	O	-	-
+
+# sent_id = STAF__110
+# text = Salloni ishte hijerëndë , me perdet e errëta dhe ndenjëset me shpinore të larta .
+1	Salloni	O	-	-
+2	ishte	O	-	-
+3	hijerëndë	O	-	-
+4	,	O	-	-
+5	me	O	-	-
+6	perdet	O	-	-
+7	e	O	-	-
+8	errëta	O	-	-
+9	dhe	O	-	-
+10	ndenjëset	O	-	-
+11	me	O	-	-
+12	shpinore	O	-	-
+13	të	O	-	-
+14	larta	O	-	-
+15	.	O	-	-
+
+# sent_id = STAF__95
+# text = Ai ishte kureshtar të dinte sa larg mund të shkonte ky atë i shenjtë me një grua .
+1	Ai	O	-	-
+2	ishte	O	-	-
+3	kureshtar	O	-	-
+4	të	O	-	-
+5	dinte	O	-	-
+6	sa	O	-	-
+7	larg	O	-	-
+8	mund	O	-	-
+9	të	O	-	-
+10	shkonte	O	-	-
+11	ky	O	-	-
+12	atë	O	-	-
+13	i	O	-	-
+14	shenjtë	O	-	-
+15	me	O	-	-
+16	një	O	-	-
+17	grua	O	-	-
+18	.	O	-	-
+
+# sent_id = STAF__148
+# text = Nuk e di çfarë i u kujtua Ernestit ato çaste ( gjithmonë nëse i u kujtua gjë ) , por mua më dolën përpara syve ata tre – katër muajt e parë pas vdekjes së gruas së Vedatit dhe ky i fundit që u kthye në një njollë të zezë gjatë ditës dhe një hije të padukshme gjatë natës , derisa , dalëngadalë , doli sërish në diell .
+1	Nuk	O	-	-
+2	e	O	-	-
+3	di	O	-	-
+4	çfarë	O	-	-
+5	i	O	-	-
+6	u	O	-	-
+7	kujtua	O	-	-
+8	Ernestit	B-PER	-	both
+9	ato	O	-	-
+10	çaste	O	-	-
+11	(	O	-	-
+12	gjithmonë	O	-	-
+13	nëse	O	-	-
+14	i	O	-	-
+15	u	O	-	-
+16	kujtua	O	-	-
+17	gjë	O	-	-
+18	)	O	-	-
+19	,	O	-	-
+20	por	O	-	-
+21	mua	O	-	-
+22	më	O	-	-
+23	dolën	O	-	-
+24	përpara	O	-	-
+25	syve	O	-	-
+26	ata	O	-	-
+27	tre	O	-	-
+28	–	O	-	-
+29	katër	O	-	-
+30	muajt	O	-	-
+31	e	O	-	-
+32	parë	O	-	-
+33	pas	O	-	-
+34	vdekjes	O	-	-
+35	së	O	-	-
+36	gruas	O	-	-
+37	së	O	-	-
+38	Vedatit	B-PER	-	both
+39	dhe	O	-	-
+40	ky	O	-	-
+41	i	O	-	-
+42	fundit	O	-	-
+43	që	O	-	-
+44	u	O	-	-
+45	kthye	O	-	-
+46	në	O	-	-
+47	një	O	-	-
+48	njollë	O	-	-
+49	të	O	-	-
+50	zezë	O	-	-
+51	gjatë	O	-	-
+52	ditës	O	-	-
+53	dhe	O	-	-
+54	një	O	-	-
+55	hije	O	-	-
+56	të	O	-	-
+57	padukshme	O	-	-
+58	gjatë	O	-	-
+59	natës	O	-	-
+60	,	O	-	-
+61	derisa	O	-	-
+62	,	O	-	-
+63	dalëngadalë	O	-	-
+64	,	O	-	-
+65	doli	O	-	-
+66	sërish	O	-	-
+67	në	O	-	-
+68	diell	O	-	-
+69	.	O	-	-
+
+# sent_id = STAF__166
+# text = Si e di ky se Nerminja jonë ka lindur djalë ?
+1	Si	O	-	-
+2	e	O	-	-
+3	di	O	-	-
+4	ky	O	-	-
+5	se	O	-	-
+6	Nerminja	B-PER	-	both
+7	jonë	O	-	-
+8	ka	O	-	-
+9	lindur	O	-	-
+10	djalë	O	-	-
+11	?	O	-	-
+
+# sent_id = STAF__120
+# text = Kurrë !
+1	Kurrë	O	-	-
+2	!	O	-	-
+
+# sent_id = STAF__60
+# text = Kjo lidhet me Dizin , kështu quhet njerka ime .
+1	Kjo	O	-	-
+2	lidhet	O	-	-
+3	me	O	-	-
+4	Dizin	B-PER	-	both
+5	,	O	-	-
+6	kështu	O	-	-
+7	quhet	O	-	-
+8	njerka	O	-	-
+9	ime	O	-	-
+10	.	O	-	-
+
+# sent_id = STAF__80
+# text = Ajo lagte fushën dhe brigjet dhe shkëlqente mbi asfaltin e zi të udhës automobilistike .
+1	Ajo	O	-	-
+2	lagte	O	-	-
+3	fushën	O	-	-
+4	dhe	O	-	-
+5	brigjet	O	-	-
+6	dhe	O	-	-
+7	shkëlqente	O	-	-
+8	mbi	O	-	-
+9	asfaltin	O	-	-
+10	e	O	-	-
+11	zi	O	-	-
+12	të	O	-	-
+13	udhës	O	-	-
+14	automobilistike	O	-	-
+15	.	O	-	-
+
+# sent_id = STAF__129
+# text = Këngët e tyne ?
+1	Këngët	O	-	-
+2	e	O	-	-
+3	tyne	O	-	-
+4	?	O	-	-
+
+# sent_id = STAF__105
+# text = Prifti kërkoi kakao .
+1	Prifti	O	-	-
+2	kërkoi	O	-	-
+3	kakao	O	-	-
+4	.	O	-	-
+
+# sent_id = STAF__83
+# text = Bisedimet midis dy qeverive kishin filluar që në pranverë , por marrëveshja përfundimtare u nënshkrua vetëm në fund të gushtit , në kohën e vranësirave të para .
+1	Bisedimet	O	-	-
+2	midis	O	-	-
+3	dy	O	-	-
+4	qeverive	O	-	-
+5	kishin	O	-	-
+6	filluar	O	-	-
+7	që	O	-	-
+8	në	O	-	-
+9	pranverë	O	-	-
+10	,	O	-	-
+11	por	O	-	-
+12	marrëveshja	O	-	-
+13	përfundimtare	O	-	-
+14	u	O	-	-
+15	nënshkrua	O	-	-
+16	vetëm	O	-	-
+17	në	O	-	-
+18	fund	O	-	-
+19	të	O	-	-
+20	gushtit	O	-	-
+21	,	O	-	-
+22	në	O	-	-
+23	kohën	O	-	-
+24	e	O	-	-
+25	vranësirave	O	-	-
+26	të	O	-	-
+27	para	O	-	-
+28	.	O	-	-
+
+# sent_id = STAF__169
+# text = Nëna , të cilën e gëzon kjo pyetje , na kap për duarsh mua dhe Ervehenë , thuajse do të donte të na thoshte : është njeri ky , shejtan apo evlia ?
+1	Nëna	O	-	-
+2	,	O	-	-
+3	të	O	-	-
+4	cilën	O	-	-
+5	e	O	-	-
+6	gëzon	O	-	-
+7	kjo	O	-	-
+8	pyetje	O	-	-
+9	,	O	-	-
+10	na	O	-	-
+11	kap	O	-	-
+12	për	O	-	-
+13	duarsh	O	-	-
+14	mua	O	-	-
+15	dhe	O	-	-
+16	Ervehenë	B-PER	-	both
+17	,	O	-	-
+18	thuajse	O	-	-
+19	do	O	-	-
+20	të	O	-	-
+21	donte	O	-	-
+22	të	O	-	-
+23	na	O	-	-
+24	thoshte	O	-	-
+25	:	O	-	-
+26	është	O	-	-
+27	njeri	O	-	-
+28	ky	O	-	-
+29	,	O	-	-
+30	shejtan	O	-	-
+31	apo	O	-	-
+32	evlia	O	-	-
+33	?	O	-	-
+
+# sent_id = STAF__123
+# text = Edhe nëse vullneti të mpaket e të tretet si uji i borës .
+1	Edhe	O	-	-
+2	nëse	O	-	-
+3	vullneti	O	-	-
+4	të	O	-	-
+5	mpaket	O	-	-
+6	e	O	-	-
+7	të	O	-	-
+8	tretet	O	-	-
+9	si	O	-	-
+10	uji	O	-	-
+11	i	O	-	-
+12	borës	O	-	-
+13	.	O	-	-
+
+# sent_id = STAF__136
+# text = Por jo asaj të borës së bardhë .
+1	Por	O	-	-
+2	jo	O	-	-
+3	asaj	O	-	-
+4	të	O	-	-
+5	borës	O	-	-
+6	së	O	-	-
+7	bardhë	O	-	-
+8	.	O	-	-
+
+# sent_id = STAF__114
+# text = - Nesër do të merrem përsëri me hartat dhe do të rishikoj planin për turneun e dytë .
+1	-	O	-	-
+2	Nesër	O	-	-
+3	do	O	-	-
+4	të	O	-	-
+5	merrem	O	-	-
+6	përsëri	O	-	-
+7	me	O	-	-
+8	hartat	O	-	-
+9	dhe	O	-	-
+10	do	O	-	-
+11	të	O	-	-
+12	rishikoj	O	-	-
+13	planin	O	-	-
+14	për	O	-	-
+15	turneun	O	-	-
+16	e	O	-	-
+17	dytë	O	-	-
+18	.	O	-	-
+
+# sent_id = STAF__138
+# text = Qoftë edhe për pak çaste . . .
+1	Qoftë	O	-	-
+2	edhe	O	-	-
+3	për	O	-	-
+4	pak	O	-	-
+5	çaste	O	-	-
+6	.	O	-	-
+7	.	O	-	-
+8	.	O	-	-
+
+# sent_id = STAF__107
+# text = Nga taverna poshtë dëgjohej muzikë .
+1	Nga	O	-	-
+2	taverna	O	-	-
+3	poshtë	O	-	-
+4	dëgjohej	O	-	-
+5	muzikë	O	-	-
+6	.	O	-	-
+
+# sent_id = STAF__27
+# text = S' ke gjak shqiptari , po gjak zuzari !
+1	S'	O	-	-
+2	ke	O	-	-
+3	gjak	O	-	-
+4	shqiptari	O	-	-
+5	,	O	-	-
+6	po	O	-	-
+7	gjak	O	-	-
+8	zuzari	O	-	-
+9	!	O	-	-
+
+# sent_id = STAF__91
+# text = - Është vështirë , si gjithmonë kur rrethanat e zhdukjes janë të panjohura .
+1	-	O	-	-
+2	Është	O	-	-
+3	vështirë	O	-	-
+4	,	O	-	-
+5	si	O	-	-
+6	gjithmonë	O	-	-
+7	kur	O	-	-
+8	rrethanat	O	-	-
+9	e	O	-	-
+10	zhdukjes	O	-	-
+11	janë	O	-	-
+12	të	O	-	-
+13	panjohura	O	-	-
+14	.	O	-	-
+
+# sent_id = STAF__19
+# text = Prania e tij më e zhbënte edhe skutën më të errët të frikës .
+1	Prania	O	-	-
+2	e	O	-	-
+3	tij	O	-	-
+4	më	O	-	-
+5	e	O	-	-
+6	zhbënte	O	-	-
+7	edhe	O	-	-
+8	skutën	O	-	-
+9	më	O	-	-
+10	të	O	-	-
+11	errët	O	-	-
+12	të	O	-	-
+13	frikës	O	-	-
+14	.	O	-	-
+
+# sent_id = STAF__190
+# text = Babai e vazhdon pyetjen :
+1	Babai	O	-	-
+2	e	O	-	-
+3	vazhdon	O	-	-
+4	pyetjen	O	-	-
+5	:	O	-	-
+
+# sent_id = STAF__115
+# text = Është vjeshtë .
+1	Është	O	-	-
+2	vjeshtë	O	-	-
+3	.	O	-	-
+
+# sent_id = STAF__58
+# text = Por kisha kuptuar vetëm një pjesë të së vërtetës , kjo nuk ishte shtëpia e fëmijërisë , ishte një vilë me tri dhoma e një banjë në katin përdhes , po aq në katin sipër ku gjendesha unë , i rrethuar nga konforti , nga një heshtje e thellë e përhershme dhe pothuajse gjatë gjithë kohës nga përkujdesjet e devotshme të njerkës .
+1	Por	O	-	-
+2	kisha	O	-	-
+3	kuptuar	O	-	-
+4	vetëm	O	-	-
+5	një	O	-	-
+6	pjesë	O	-	-
+7	të	O	-	-
+8	së	O	-	-
+9	vërtetës	O	-	-
+10	,	O	-	-
+11	kjo	O	-	-
+12	nuk	O	-	-
+13	ishte	O	-	-
+14	shtëpia	O	-	-
+15	e	O	-	-
+16	fëmijërisë	O	-	-
+17	,	O	-	-
+18	ishte	O	-	-
+19	një	O	-	-
+20	vilë	O	-	-
+21	me	O	-	-
+22	tri	O	-	-
+23	dhoma	O	-	-
+24	e	O	-	-
+25	një	O	-	-
+26	banjë	O	-	-
+27	në	O	-	-
+28	katin	O	-	-
+29	përdhes	O	-	-
+30	,	O	-	-
+31	po	O	-	-
+32	aq	O	-	-
+33	në	O	-	-
+34	katin	O	-	-
+35	sipër	O	-	-
+36	ku	O	-	-
+37	gjendesha	O	-	-
+38	unë	O	-	-
+39	,	O	-	-
+40	i	O	-	-
+41	rrethuar	O	-	-
+42	nga	O	-	-
+43	konforti	O	-	-
+44	,	O	-	-
+45	nga	O	-	-
+46	një	O	-	-
+47	heshtje	O	-	-
+48	e	O	-	-
+49	thellë	O	-	-
+50	e	O	-	-
+51	përhershme	O	-	-
+52	dhe	O	-	-
+53	pothuajse	O	-	-
+54	gjatë	O	-	-
+55	gjithë	O	-	-
+56	kohës	O	-	-
+57	nga	O	-	-
+58	përkujdesjet	O	-	-
+59	e	O	-	-
+60	devotshme	O	-	-
+61	të	O	-	-
+62	njerkës	O	-	-
+63	.	O	-	-
+
+# sent_id = STAF__126
+# text = A si gjoksi i të dashtunës . . .
+1	A	O	-	-
+2	si	O	-	-
+3	gjoksi	O	-	-
+4	i	O	-	-
+5	të	O	-	-
+6	dashtunës	O	-	-
+7	.	O	-	-
+8	.	O	-	-
+9	.	O	-	-
+
+# sent_id = STAF__158
+# text = Asgjë e veçantë , ndonëse jo dhe aq e zakonshme .
+1	Asgjë	O	-	-
+2	e	O	-	-
+3	veçantë	O	-	-
+4	,	O	-	-
+5	ndonëse	O	-	-
+6	jo	O	-	-
+7	dhe	O	-	-
+8	aq	O	-	-
+9	e	O	-	-
+10	zakonshme	O	-	-
+11	.	O	-	-
+
+# sent_id = STAF__16
+# text = Duhej të i i hiqja Margës nga koka idenë e vdekjes .
+1	Duhej	O	-	-
+2	të	O	-	-
+3	i	O	-	-
+4	i	O	-	-
+5	hiqja	O	-	-
+6	Margës	B-PER	-	both
+7	nga	O	-	-
+8	koka	O	-	-
+9	idenë	O	-	-
+10	e	O	-	-
+11	vdekjes	O	-	-
+12	.	O	-	-
+
+# sent_id = STAF__71
+# text = Në fillim , për shkak të një ere ilaçesh dhe një mbajtësi metalik me serum aty pranë , dyshova mos ndodhesha në spital .
+1	Në	O	-	-
+2	fillim	O	-	-
+3	,	O	-	-
+4	për	O	-	-
+5	shkak	O	-	-
+6	të	O	-	-
+7	një	O	-	-
+8	ere	O	-	-
+9	ilaçesh	O	-	-
+10	dhe	O	-	-
+11	një	O	-	-
+12	mbajtësi	O	-	-
+13	metalik	O	-	-
+14	me	O	-	-
+15	serum	O	-	-
+16	aty	O	-	-
+17	pranë	O	-	-
+18	,	O	-	-
+19	dyshova	O	-	-
+20	mos	O	-	-
+21	ndodhesha	O	-	-
+22	në	O	-	-
+23	spital	O	-	-
+24	.	O	-	-
+
+# sent_id = STAF__86
+# text = Kur ai i kishte përmendur atëherë emrin e priftit , ajo ishte skuqur dhe kishte ulur sytë .
+1	Kur	O	-	-
+2	ai	O	-	-
+3	i	O	-	-
+4	kishte	O	-	-
+5	përmendur	O	-	-
+6	atëherë	O	-	-
+7	emrin	O	-	-
+8	e	O	-	-
+9	priftit	O	-	-
+10	,	O	-	-
+11	ajo	O	-	-
+12	ishte	O	-	-
+13	skuqur	O	-	-
+14	dhe	O	-	-
+15	kishte	O	-	-
+16	ulur	O	-	-
+17	sytë	O	-	-
+18	.	O	-	-
+
+# sent_id = STAF__178
+# text = Asi që prijnë teposhtë ka shumë ; njerëzve i u duhen asi që prijnë tenaltë !
+1	Asi	O	-	-
+2	që	O	-	-
+3	prijnë	O	-	-
+4	teposhtë	O	-	-
+5	ka	O	-	-
+6	shumë	O	-	-
+7	;	O	-	-
+8	njerëzve	O	-	-
+9	i	O	-	-
+10	u	O	-	-
+11	duhen	O	-	-
+12	asi	O	-	-
+13	që	O	-	-
+14	prijnë	O	-	-
+15	tenaltë	O	-	-
+16	!	O	-	-
+
+# sent_id = STAF__172
+# text = Shenjë e mirë është kjo .
+1	Shenjë	O	-	-
+2	e	O	-	-
+3	mirë	O	-	-
+4	është	O	-	-
+5	kjo	O	-	-
+6	.	O	-	-
+
+# sent_id = STAF__17
+# text = Aroma e parfumit të saj më bëri të e shihja botën të parfumuar dhe , në fund të shkallëve , para se të dilnim jashtë , përveç një regjisori të mundshëm , kisha përcaktuar dy rolet kryesore , aktorin që do të luante burrin rreth të pesëdhjetë e pesave dhe aktoren që do të luante Lorin .
+1	Aroma	O	-	-
+2	e	O	-	-
+3	parfumit	O	-	-
+4	të	O	-	-
+5	saj	O	-	-
+6	më	O	-	-
+7	bëri	O	-	-
+8	të	O	-	-
+9	e	O	-	-
+10	shihja	O	-	-
+11	botën	O	-	-
+12	të	O	-	-
+13	parfumuar	O	-	-
+14	dhe	O	-	-
+15	,	O	-	-
+16	në	O	-	-
+17	fund	O	-	-
+18	të	O	-	-
+19	shkallëve	O	-	-
+20	,	O	-	-
+21	para	O	-	-
+22	se	O	-	-
+23	të	O	-	-
+24	dilnim	O	-	-
+25	jashtë	O	-	-
+26	,	O	-	-
+27	përveç	O	-	-
+28	një	O	-	-
+29	regjisori	O	-	-
+30	të	O	-	-
+31	mundshëm	O	-	-
+32	,	O	-	-
+33	kisha	O	-	-
+34	përcaktuar	O	-	-
+35	dy	O	-	-
+36	rolet	O	-	-
+37	kryesore	O	-	-
+38	,	O	-	-
+39	aktorin	O	-	-
+40	që	O	-	-
+41	do	O	-	-
+42	të	O	-	-
+43	luante	O	-	-
+44	burrin	O	-	-
+45	rreth	O	-	-
+46	të	O	-	-
+47	pesëdhjetë	O	-	-
+48	e	O	-	-
+49	pesave	O	-	-
+50	dhe	O	-	-
+51	aktoren	O	-	-
+52	që	O	-	-
+53	do	O	-	-
+54	të	O	-	-
+55	luante	O	-	-
+56	Lorin	B-PER	-	both
+57	.	O	-	-
+
+# sent_id = STAF__51
+# text = Për të shmangur një ngatërresë të mundshme kohësh , po them : ishte dhe është shtëpia e timeti .
+1	Për	O	-	-
+2	të	O	-	-
+3	shmangur	O	-	-
+4	një	O	-	-
+5	ngatërresë	O	-	-
+6	të	O	-	-
+7	mundshme	O	-	-
+8	kohësh	O	-	-
+9	,	O	-	-
+10	po	O	-	-
+11	them	O	-	-
+12	:	O	-	-
+13	ishte	O	-	-
+14	dhe	O	-	-
+15	është	O	-	-
+16	shtëpia	O	-	-
+17	e	O	-	-
+18	timeti	O	-	-
+19	.	O	-	-
+
+# sent_id = STAF__65
+# text = I vinte keq për Lindën , i vinte keq për mua apo për veten e kështu kërkonte të çlirohej nga brejtja e mëkatit .
+1	I	O	-	-
+2	vinte	O	-	-
+3	keq	O	-	-
+4	për	O	-	-
+5	Lindën	B-PER	-	both
+6	,	O	-	-
+7	i	O	-	-
+8	vinte	O	-	-
+9	keq	O	-	-
+10	për	O	-	-
+11	mua	O	-	-
+12	apo	O	-	-
+13	për	O	-	-
+14	veten	O	-	-
+15	e	O	-	-
+16	kështu	O	-	-
+17	kërkonte	O	-	-
+18	të	O	-	-
+19	çlirohej	O	-	-
+20	nga	O	-	-
+21	brejtja	O	-	-
+22	e	O	-	-
+23	mëkatit	O	-	-
+24	.	O	-	-
+
+# sent_id = STAF__179
+# text = Nëna pëshpërit dovë , si gjithmonë kur ngjan ndonjë e papritur , kur shqetësohet shumë , kur frikësohet shumë , kur fryn erë e madhe , kur dridhet toka , kur vërshon Lumi i Madh apo , madje , kur vdes ndonjë grua gjatë lindjes .
+1	Nëna	O	-	-
+2	pëshpërit	O	-	-
+3	dovë	O	-	-
+4	,	O	-	-
+5	si	O	-	-
+6	gjithmonë	O	-	-
+7	kur	O	-	-
+8	ngjan	O	-	-
+9	ndonjë	O	-	-
+10	e	O	-	-
+11	papritur	O	-	-
+12	,	O	-	-
+13	kur	O	-	-
+14	shqetësohet	O	-	-
+15	shumë	O	-	-
+16	,	O	-	-
+17	kur	O	-	-
+18	frikësohet	O	-	-
+19	shumë	O	-	-
+20	,	O	-	-
+21	kur	O	-	-
+22	fryn	O	-	-
+23	erë	O	-	-
+24	e	O	-	-
+25	madhe	O	-	-
+26	,	O	-	-
+27	kur	O	-	-
+28	dridhet	O	-	-
+29	toka	O	-	-
+30	,	O	-	-
+31	kur	O	-	-
+32	vërshon	O	-	-
+33	Lumi	B-LOC	-	megi
+34	i	I-LOC	-	megi
+35	Madh	I-LOC	-	megi
+36	apo	O	-	-
+37	,	O	-	-
+38	madje	O	-	-
+39	,	O	-	-
+40	kur	O	-	-
+41	vdes	O	-	-
+42	ndonjë	O	-	-
+43	grua	O	-	-
+44	gjatë	O	-	-
+45	lindjes	O	-	-
+46	.	O	-	-
+
+# sent_id = STAF__66
+# text = Po ndoshta në çastin e rikthimit të vetëdijes ajo më u shfaq jo për të më kujtuar ndonjë mëkat të sajin .
+1	Po	O	-	-
+2	ndoshta	O	-	-
+3	në	O	-	-
+4	çastin	O	-	-
+5	e	O	-	-
+6	rikthimit	O	-	-
+7	të	O	-	-
+8	vetëdijes	O	-	-
+9	ajo	O	-	-
+10	më	O	-	-
+11	u	O	-	-
+12	shfaq	O	-	-
+13	jo	O	-	-
+14	për	O	-	-
+15	të	O	-	-
+16	më	O	-	-
+17	kujtuar	O	-	-
+18	ndonjë	O	-	-
+19	mëkat	O	-	-
+20	të	O	-	-
+21	sajin	O	-	-
+22	.	O	-	-
+
+# sent_id = STAF__92
+# text = - Vështirë është , - pohoi prifti me një ton të thatë , - por ende jemi në fillim .
+1	-	O	-	-
+2	Vështirë	O	-	-
+3	është	O	-	-
+4	,	O	-	-
+5	-	O	-	-
+6	pohoi	O	-	-
+7	prifti	O	-	-
+8	me	O	-	-
+9	një	O	-	-
+10	ton	O	-	-
+11	të	O	-	-
+12	thatë	O	-	-
+13	,	O	-	-
+14	-	O	-	-
+15	por	O	-	-
+16	ende	O	-	-
+17	jemi	O	-	-
+18	në	O	-	-
+19	fillim	O	-	-
+20	.	O	-	-
+
+# sent_id = STAF__20
+# text = - Kështu janë poetët ?
+1	-	O	-	-
+2	Kështu	O	-	-
+3	janë	O	-	-
+4	poetët	O	-	-
+5	?	O	-	-
+
+# sent_id = STAF__184_1
+# text = Ky edhe latinisht di !
+1	Ky	O	-	-
+2	edhe	O	-	-
+3	latinisht	O	-	-
+4	di	O	-	-
+5	!	O	-	-
+
+# sent_id = STAF__78
+# text = Mbi tokën e huaj binte shi përzier me dëborë .
+1	Mbi	O	-	-
+2	tokën	O	-	-
+3	e	O	-	-
+4	huaj	O	-	-
+5	binte	O	-	-
+6	shi	O	-	-
+7	përzier	O	-	-
+8	me	O	-	-
+9	dëborë	O	-	-
+10	.	O	-	-
+
+# sent_id = STAF__2
+# text = Tërë ditën i e prishi mendjen me tambura , tërë natën i e prishi mendjen me .
+1	Tërë	O	-	-
+2	ditën	O	-	-
+3	i	O	-	-
+4	e	O	-	-
+5	prishi	O	-	-
+6	mendjen	O	-	-
+7	me	O	-	-
+8	tambura	O	-	-
+9	,	O	-	-
+10	tërë	O	-	-
+11	natën	O	-	-
+12	i	O	-	-
+13	e	O	-	-
+14	prishi	O	-	-
+15	mendjen	O	-	-
+16	me	O	-	-
+17	.	O	-	-
+
+# sent_id = STAF__69
+# text = Pata përshtypjen se brenda kafkës më pluskonte një përzierje si llavë vullkanike .
+1	Pata	O	-	-
+2	përshtypjen	O	-	-
+3	se	O	-	-
+4	brenda	O	-	-
+5	kafkës	O	-	-
+6	më	O	-	-
+7	pluskonte	O	-	-
+8	një	O	-	-
+9	përzierje	O	-	-
+10	si	O	-	-
+11	llavë	O	-	-
+12	vullkanike	O	-	-
+13	.	O	-	-
+
+# sent_id = STAF__57
+# text = Ndryshe nuk ka si shpjegohet që pas një humbjeje të vetëdijes , me të hapur sytë , fytyra e parë që më u shfaq ishte ajo e njerkës sime , e unë e kuptova ku ndodhesha .
+1	Ndryshe	O	-	-
+2	nuk	O	-	-
+3	ka	O	-	-
+4	si	O	-	-
+5	shpjegohet	O	-	-
+6	që	O	-	-
+7	pas	O	-	-
+8	një	O	-	-
+9	humbjeje	O	-	-
+10	të	O	-	-
+11	vetëdijes	O	-	-
+12	,	O	-	-
+13	me	O	-	-
+14	të	O	-	-
+15	hapur	O	-	-
+16	sytë	O	-	-
+17	,	O	-	-
+18	fytyra	O	-	-
+19	e	O	-	-
+20	parë	O	-	-
+21	që	O	-	-
+22	më	O	-	-
+23	u	O	-	-
+24	shfaq	O	-	-
+25	ishte	O	-	-
+26	ajo	O	-	-
+27	e	O	-	-
+28	njerkës	O	-	-
+29	sime	O	-	-
+30	,	O	-	-
+31	e	O	-	-
+32	unë	O	-	-
+33	e	O	-	-
+34	kuptova	O	-	-
+35	ku	O	-	-
+36	ndodhesha	O	-	-
+37	.	O	-	-
+
+# sent_id = STAF__6
+# text = Më u zhduk tani !
+1	Më	O	-	-
+2	u	O	-	-
+3	zhduk	O	-	-
+4	tani	O	-	-
+5	!	O	-	-
+
+# sent_id = STAF__118
+# text = Midis tyre duhet të ketë ndodhur diçka .
+1	Midis	O	-	-
+2	tyre	O	-	-
+3	duhet	O	-	-
+4	të	O	-	-
+5	ketë	O	-	-
+6	ndodhur	O	-	-
+7	diçka	O	-	-
+8	.	O	-	-
+
+# sent_id = STAF__164
+# text = Nuk mbaja mend ndonjë feste të mirëfilltë ditëlindjeje , për më tepër , e dija se këto organizoheshin për përvjetorë , por vetë më kishin pyetur .
+1	Nuk	O	-	-
+2	mbaja	O	-	-
+3	mend	O	-	-
+4	ndonjë	O	-	-
+5	feste	O	-	-
+6	të	O	-	-
+7	mirëfilltë	O	-	-
+8	ditëlindjeje	O	-	-
+9	,	O	-	-
+10	për	O	-	-
+11	më	O	-	-
+12	tepër	O	-	-
+13	,	O	-	-
+14	e	O	-	-
+15	dija	O	-	-
+16	se	O	-	-
+17	këto	O	-	-
+18	organizoheshin	O	-	-
+19	për	O	-	-
+20	përvjetorë	O	-	-
+21	,	O	-	-
+22	por	O	-	-
+23	vetë	O	-	-
+24	më	O	-	-
+25	kishin	O	-	-
+26	pyetur	O	-	-
+27	.	O	-	-
+
+# sent_id = STAF__77
+# text = Duket njerëzit kishin hequr dorë nga shkrehjet e armëve dhe unë , i lehtë si një pupël pëllumbi e rrëmbyer nga era , ndjeva qartë se po humbisja në pavetëdije e ndoshta do të e gjeja shtegun për të vajtur te Linda .
+1	Duket	O	-	-
+2	njerëzit	O	-	-
+3	kishin	O	-	-
+4	hequr	O	-	-
+5	dorë	O	-	-
+6	nga	O	-	-
+7	shkrehjet	O	-	-
+8	e	O	-	-
+9	armëve	O	-	-
+10	dhe	O	-	-
+11	unë	O	-	-
+12	,	O	-	-
+13	i	O	-	-
+14	lehtë	O	-	-
+15	si	O	-	-
+16	një	O	-	-
+17	pupël	O	-	-
+18	pëllumbi	O	-	-
+19	e	O	-	-
+20	rrëmbyer	O	-	-
+21	nga	O	-	-
+22	era	O	-	-
+23	,	O	-	-
+24	ndjeva	O	-	-
+25	qartë	O	-	-
+26	se	O	-	-
+27	po	O	-	-
+28	humbisja	O	-	-
+29	në	O	-	-
+30	pavetëdije	O	-	-
+31	e	O	-	-
+32	ndoshta	O	-	-
+33	do	O	-	-
+34	të	O	-	-
+35	e	O	-	-
+36	gjeja	O	-	-
+37	shtegun	O	-	-
+38	për	O	-	-
+39	të	O	-	-
+40	vajtur	O	-	-
+41	te	O	-	-
+42	Linda	B-PER	-	both
+43	.	O	-	-
+
+# sent_id = STAF__35
+# text = Unë e di ç' nofkë do të i vinin një njeriu me ngasje për të thyer e ulërirë e deri këtu do të ishte gjysma e së keqes .
+1	Unë	O	-	-
+2	e	O	-	-
+3	di	O	-	-
+4	ç'	O	-	-
+5	nofkë	O	-	-
+6	do	O	-	-
+7	të	O	-	-
+8	i	O	-	-
+9	vinin	O	-	-
+10	një	O	-	-
+11	njeriu	O	-	-
+12	me	O	-	-
+13	ngasje	O	-	-
+14	për	O	-	-
+15	të	O	-	-
+16	thyer	O	-	-
+17	e	O	-	-
+18	ulërirë	O	-	-
+19	e	O	-	-
+20	deri	O	-	-
+21	këtu	O	-	-
+22	do	O	-	-
+23	të	O	-	-
+24	ishte	O	-	-
+25	gjysma	O	-	-
+26	e	O	-	-
+27	së	O	-	-
+28	keqes	O	-	-
+29	.	O	-	-
+
+# sent_id = STAF__10
+# text = Jam përpjekur shpesh të i gjej një domethënie , por askush nuk ishte në gjendje të më e shpjegonte .
+1	Jam	O	-	-
+2	përpjekur	O	-	-
+3	shpesh	O	-	-
+4	të	O	-	-
+5	i	O	-	-
+6	gjej	O	-	-
+7	një	O	-	-
+8	domethënie	O	-	-
+9	,	O	-	-
+10	por	O	-	-
+11	askush	O	-	-
+12	nuk	O	-	-
+13	ishte	O	-	-
+14	në	O	-	-
+15	gjendje	O	-	-
+16	të	O	-	-
+17	më	O	-	-
+18	e	O	-	-
+19	shpjegonte	O	-	-
+20	.	O	-	-
+
+# sent_id = STAF__48
+# text = Ja , përsëri rashë brenda me këmbët e mia , siç bie miza në rrjetën e merimangës .
+1	Ja	O	-	-
+2	,	O	-	-
+3	përsëri	O	-	-
+4	rashë	O	-	-
+5	brenda	O	-	-
+6	me	O	-	-
+7	këmbët	O	-	-
+8	e	O	-	-
+9	mia	O	-	-
+10	,	O	-	-
+11	siç	O	-	-
+12	bie	O	-	-
+13	miza	O	-	-
+14	në	O	-	-
+15	rrjetën	O	-	-
+16	e	O	-	-
+17	merimangës	O	-	-
+18	.	O	-	-
+
+# sent_id = STAF__146
+# text = Vedati ngriti supet , si të ishte bërë me turp , kurse unë vajta e thashë :
+1	Vedati	B-PER	-	both
+2	ngriti	O	-	-
+3	supet	O	-	-
+4	,	O	-	-
+5	si	O	-	-
+6	të	O	-	-
+7	ishte	O	-	-
+8	bërë	O	-	-
+9	me	O	-	-
+10	turp	O	-	-
+11	,	O	-	-
+12	kurse	O	-	-
+13	unë	O	-	-
+14	vajta	O	-	-
+15	e	O	-	-
+16	thashë	O	-	-
+17	:	O	-	-
+
+# sent_id = STAF__174
+# text = Çka po dëgjojmë ?
+1	Çka	O	-	-
+2	po	O	-	-
+3	dëgjojmë	O	-	-
+4	?	O	-	-
+
+# sent_id = STAF__79
+# text = Sqota kishte qullur betonin e pistës së aeroportit , ndërtesat , rojat .
+1	Sqota	O	-	-
+2	kishte	O	-	-
+3	qullur	O	-	-
+4	betonin	O	-	-
+5	e	O	-	-
+6	pistës	O	-	-
+7	së	O	-	-
+8	aeroportit	O	-	-
+9	,	O	-	-
+10	ndërtesat	O	-	-
+11	,	O	-	-
+12	rojat	O	-	-
+13	.	O	-	-
+
+# sent_id = STAF__156
+# text = Këtë herë , do dëshiroja që festat e vitit të ri të i kalonim te " Parku i dëshirave " .
+1	Këtë	O	-	-
+2	herë	O	-	-
+3	,	O	-	-
+4	do	O	-	-
+5	dëshiroja	O	-	-
+6	që	O	-	-
+7	festat	O	-	-
+8	e	O	-	-
+9	vitit	O	-	-
+10	të	O	-	-
+11	ri	O	-	-
+12	të	O	-	-
+13	i	O	-	-
+14	kalonim	O	-	-
+15	te	O	-	-
+16	"	O	-	-
+17	Parku	B-LOC	-	megi
+18	i	I-LOC	-	megi
+19	dëshirave	I-LOC	-	megi
+20	"	O	-	-
+21	.	O	-	-
+
+# sent_id = STAF__37
+# text = Çështja është se në kokën time ndodh një ngatërresë , s' jam i sigurt nëse jetoj një realitet të vërtetë apo ngjarjet i përkasin një të shkuare , kam mbetur brenda tyre e nuk shqitem dot .
+1	Çështja	O	-	-
+2	është	O	-	-
+3	se	O	-	-
+4	në	O	-	-
+5	kokën	O	-	-
+6	time	O	-	-
+7	ndodh	O	-	-
+8	një	O	-	-
+9	ngatërresë	O	-	-
+10	,	O	-	-
+11	s'	O	-	-
+12	jam	O	-	-
+13	i	O	-	-
+14	sigurt	O	-	-
+15	nëse	O	-	-
+16	jetoj	O	-	-
+17	një	O	-	-
+18	realitet	O	-	-
+19	të	O	-	-
+20	vërtetë	O	-	-
+21	apo	O	-	-
+22	ngjarjet	O	-	-
+23	i	O	-	-
+24	përkasin	O	-	-
+25	një	O	-	-
+26	të	O	-	-
+27	shkuare	O	-	-
+28	,	O	-	-
+29	kam	O	-	-
+30	mbetur	O	-	-
+31	brenda	O	-	-
+32	tyre	O	-	-
+33	e	O	-	-
+34	nuk	O	-	-
+35	shqitem	O	-	-
+36	dot	O	-	-
+37	.	O	-	-
+
+# sent_id = STAF__162
+# text = Kur u provokova për dhuratën , që do doja për atë ditë , ndodheshim në shtëpi .
+1	Kur	O	-	-
+2	u	O	-	-
+3	provokova	O	-	-
+4	për	O	-	-
+5	dhuratën	O	-	-
+6	,	O	-	-
+7	që	O	-	-
+8	do	O	-	-
+9	doja	O	-	-
+10	për	O	-	-
+11	atë	O	-	-
+12	ditë	O	-	-
+13	,	O	-	-
+14	ndodheshim	O	-	-
+15	në	O	-	-
+16	shtëpi	O	-	-
+17	.	O	-	-
+
+# sent_id = STAF__97
+# text = - Ai është i vetmi oficer madhor i padeportuar gjer më sot .
+1	-	O	-	-
+2	Ai	O	-	-
+3	është	O	-	-
+4	i	O	-	-
+5	vetmi	O	-	-
+6	oficer	O	-	-
+7	madhor	O	-	-
+8	i	O	-	-
+9	padeportuar	O	-	-
+10	gjer	O	-	-
+11	më	O	-	-
+12	sot	O	-	-
+13	.	O	-	-
+
+# sent_id = STAF__54
+# text = U largova nga shtëpia , më e saktë është të thuhet më përzuri ai , të mos e shkelësh më këtë prag , më tha , shtoi se i vinte ndot prej meje , i vinte turp , e unë u largova i errur , pa asnjë ide se ku do të shkoja , mjafton të i ikja prepotencës së tij imperiale .
+1	U	O	-	-
+2	largova	O	-	-
+3	nga	O	-	-
+4	shtëpia	O	-	-
+5	,	O	-	-
+6	më	O	-	-
+7	e	O	-	-
+8	saktë	O	-	-
+9	është	O	-	-
+10	të	O	-	-
+11	thuhet	O	-	-
+12	më	O	-	-
+13	përzuri	O	-	-
+14	ai	O	-	-
+15	,	O	-	-
+16	të	O	-	-
+17	mos	O	-	-
+18	e	O	-	-
+19	shkelësh	O	-	-
+20	më	O	-	-
+21	këtë	O	-	-
+22	prag	O	-	-
+23	,	O	-	-
+24	më	O	-	-
+25	tha	O	-	-
+26	,	O	-	-
+27	shtoi	O	-	-
+28	se	O	-	-
+29	i	O	-	-
+30	vinte	O	-	-
+31	ndot	O	-	-
+32	prej	O	-	-
+33	meje	O	-	-
+34	,	O	-	-
+35	i	O	-	-
+36	vinte	O	-	-
+37	turp	O	-	-
+38	,	O	-	-
+39	e	O	-	-
+40	unë	O	-	-
+41	u	O	-	-
+42	largova	O	-	-
+43	i	O	-	-
+44	errur	O	-	-
+45	,	O	-	-
+46	pa	O	-	-
+47	asnjë	O	-	-
+48	ide	O	-	-
+49	se	O	-	-
+50	ku	O	-	-
+51	do	O	-	-
+52	të	O	-	-
+53	shkoja	O	-	-
+54	,	O	-	-
+55	mjafton	O	-	-
+56	të	O	-	-
+57	i	O	-	-
+58	ikja	O	-	-
+59	prepotencës	O	-	-
+60	së	O	-	-
+61	tij	O	-	-
+62	imperiale	O	-	-
+63	.	O	-	-
+
+# sent_id = STAF__119
+# text = Ajo ishte e bukur , sidomos në plazh .
+1	Ajo	O	-	-
+2	ishte	O	-	-
+3	e	O	-	-
+4	bukur	O	-	-
+5	,	O	-	-
+6	sidomos	O	-	-
+7	në	O	-	-
+8	plazh	O	-	-
+9	.	O	-	-
+
+# sent_id = STAF__106
+# text = Ishte e shtunë .
+1	Ishte	O	-	-
+2	e	O	-	-
+3	shtunë	O	-	-
+4	.	O	-	-
+
+# sent_id = STAF__14
+# text = Para se të u i mbathte , kioskën i e paskej shitur dikujt tjetër e ky tjetri e zmadhoi , e mbuloi me tendë , krijoi një rrethim me parmakë e zinxhirë , vuri karrike , brenda dhe jashtë , e ktheu në pijetore .
+1	Para	O	-	-
+2	se	O	-	-
+3	të	O	-	-
+4	u	O	-	-
+5	i	O	-	-
+6	mbathte	O	-	-
+7	,	O	-	-
+8	kioskën	O	-	-
+9	i	O	-	-
+10	e	O	-	-
+11	paskej	O	-	-
+12	shitur	O	-	-
+13	dikujt	O	-	-
+14	tjetër	O	-	-
+15	e	O	-	-
+16	ky	O	-	-
+17	tjetri	O	-	-
+18	e	O	-	-
+19	zmadhoi	O	-	-
+20	,	O	-	-
+21	e	O	-	-
+22	mbuloi	O	-	-
+23	me	O	-	-
+24	tendë	O	-	-
+25	,	O	-	-
+26	krijoi	O	-	-
+27	një	O	-	-
+28	rrethim	O	-	-
+29	me	O	-	-
+30	parmakë	O	-	-
+31	e	O	-	-
+32	zinxhirë	O	-	-
+33	,	O	-	-
+34	vuri	O	-	-
+35	karrike	O	-	-
+36	,	O	-	-
+37	brenda	O	-	-
+38	dhe	O	-	-
+39	jashtë	O	-	-
+40	,	O	-	-
+41	e	O	-	-
+42	ktheu	O	-	-
+43	në	O	-	-
+44	pijetore	O	-	-
+45	.	O	-	-
+
+# sent_id = STAF__127
+# text = Zana e Malit ?
+1	Zana	B-PER	-	both
+2	e	I-PER	-	both
+3	Malit	I-PER	-	both
+4	?	O	-	-
+
+# sent_id = STAF__89
+# text = - Ndoshta , do të e gjejmë , - tha prifti dhe uli sytë .
+1	-	O	-	-
+2	Ndoshta	O	-	-
+3	,	O	-	-
+4	do	O	-	-
+5	të	O	-	-
+6	e	O	-	-
+7	gjejmë	O	-	-
+8	,	O	-	-
+9	-	O	-	-
+10	tha	O	-	-
+11	prifti	O	-	-
+12	dhe	O	-	-
+13	uli	O	-	-
+14	sytë	O	-	-
+15	.	O	-	-
+
+# sent_id = STAF__143
+# text = Ernesti hapi mbështjellësen e bardhë dhe ndërkohë që bëri , më u deshën disa sekonda të kuptoja që e kishte bërë , pasi edhe ajo që nxori prej mbështjellëses , ishte po aq e bardhë sa ajo .
+1	Ernesti	B-PER	-	both
+2	hapi	O	-	-
+3	mbështjellësen	O	-	-
+4	e	O	-	-
+5	bardhë	O	-	-
+6	dhe	O	-	-
+7	ndërkohë	O	-	-
+8	që	O	-	-
+9	bëri	O	-	-
+10	,	O	-	-
+11	më	O	-	-
+12	u	O	-	-
+13	deshën	O	-	-
+14	disa	O	-	-
+15	sekonda	O	-	-
+16	të	O	-	-
+17	kuptoja	O	-	-
+18	që	O	-	-
+19	e	O	-	-
+20	kishte	O	-	-
+21	bërë	O	-	-
+22	,	O	-	-
+23	pasi	O	-	-
+24	edhe	O	-	-
+25	ajo	O	-	-
+26	që	O	-	-
+27	nxori	O	-	-
+28	prej	O	-	-
+29	mbështjellëses	O	-	-
+30	,	O	-	-
+31	ishte	O	-	-
+32	po	O	-	-
+33	aq	O	-	-
+34	e	O	-	-
+35	bardhë	O	-	-
+36	sa	O	-	-
+37	ajo	O	-	-
+38	.	O	-	-
+
+# sent_id = STAF__12
+# text = Do të vënë buzën në gaz , do të u shkojë mendja te nofka ime .
+1	Do	O	-	-
+2	të	O	-	-
+3	vënë	O	-	-
+4	buzën	O	-	-
+5	në	O	-	-
+6	gaz	O	-	-
+7	,	O	-	-
+8	do	O	-	-
+9	të	O	-	-
+10	u	O	-	-
+11	shkojë	O	-	-
+12	mendja	O	-	-
+13	te	O	-	-
+14	nofka	O	-	-
+15	ime	O	-	-
+16	.	O	-	-
+
+# sent_id = STAF__113
+# text = - E besoj .
+1	-	O	-	-
+2	E	O	-	-
+3	besoj	O	-	-
+4	.	O	-	-
+
+# sent_id = STAF__147
+# text = – Një libër i bardhë .
+1	–	O	-	-
+2	Një	O	-	-
+3	libër	O	-	-
+4	i	O	-	-
+5	bardhë	O	-	-
+6	.	O	-	-
+
+# sent_id = STAF__96
+# text = - Duhet të i gjejmë eshtrat e kolonelit patjetër , - tha gjenerali .
+1	-	O	-	-
+2	Duhet	O	-	-
+3	të	O	-	-
+4	i	O	-	-
+5	gjejmë	O	-	-
+6	eshtrat	O	-	-
+7	e	O	-	-
+8	kolonelit	O	-	-
+9	patjetër	O	-	-
+10	,	O	-	-
+11	-	O	-	-
+12	tha	O	-	-
+13	gjenerali	O	-	-
+14	.	O	-	-
+
+# sent_id = STAF__140
+# text = Në takimin e të nesërmes së rrëfimit të Ernestit , Vedati erdhi në verandën time me një kuti të mbështjellë me letër të bardhë .
+1	Në	O	-	-
+2	takimin	O	-	-
+3	e	O	-	-
+4	të	O	-	-
+5	nesërmes	O	-	-
+6	së	O	-	-
+7	rrëfimit	O	-	-
+8	të	O	-	-
+9	Ernestit	B-PER	-	both
+10	,	O	-	-
+11	Vedati	B-PER	-	both
+12	erdhi	O	-	-
+13	në	O	-	-
+14	verandën	O	-	-
+15	time	O	-	-
+16	me	O	-	-
+17	një	O	-	-
+18	kuti	O	-	-
+19	të	O	-	-
+20	mbështjellë	O	-	-
+21	me	O	-	-
+22	letër	O	-	-
+23	të	O	-	-
+24	bardhë	O	-	-
+25	.	O	-	-
+
+# sent_id = STAF__157
+# text = Ja , kjo ishte !
+1	Ja	O	-	-
+2	,	O	-	-
+3	kjo	O	-	-
+4	ishte	O	-	-
+5	!	O	-	-
+
+# sent_id = STAF__40
+# text = Gjatë ditës , nga mëngjesi në mbrëmje , heshtjen vërtet e prishin në mënyrë alternative kambanat e një kishe , kënga e një hoxhe e transmetuar me altoparlant nga minarja e një xhamie dhe natën , fill pas vendosjes së ndalim-qarkullimit të gjendjes së jashtëzakonshme , krismat e kallashnikovëve .
+1	Gjatë	O	-	-
+2	ditës	O	-	-
+3	,	O	-	-
+4	nga	O	-	-
+5	mëngjesi	O	-	-
+6	në	O	-	-
+7	mbrëmje	O	-	-
+8	,	O	-	-
+9	heshtjen	O	-	-
+10	vërtet	O	-	-
+11	e	O	-	-
+12	prishin	O	-	-
+13	në	O	-	-
+14	mënyrë	O	-	-
+15	alternative	O	-	-
+16	kambanat	O	-	-
+17	e	O	-	-
+18	një	O	-	-
+19	kishe	O	-	-
+20	,	O	-	-
+21	kënga	O	-	-
+22	e	O	-	-
+23	një	O	-	-
+24	hoxhe	O	-	-
+25	e	O	-	-
+26	transmetuar	O	-	-
+27	me	O	-	-
+28	altoparlant	O	-	-
+29	nga	O	-	-
+30	minarja	O	-	-
+31	e	O	-	-
+32	një	O	-	-
+33	xhamie	O	-	-
+34	dhe	O	-	-
+35	natën	O	-	-
+36	,	O	-	-
+37	fill	O	-	-
+38	pas	O	-	-
+39	vendosjes	O	-	-
+40	së	O	-	-
+41	ndalim-qarkullimit	O	-	-
+42	të	O	-	-
+43	gjendjes	O	-	-
+44	së	O	-	-
+45	jashtëzakonshme	O	-	-
+46	,	O	-	-
+47	krismat	O	-	-
+48	e	O	-	-
+49	kallashnikovëve	O	-	-
+50	.	O	-	-
+
+# sent_id = STAF__180
+# text = Erveheja i afrohet edhe më tepër nënës dhe ngjitet për të : dëshiron të jetë e sigurt si kur ishte në barkun e saj !
+1	Erveheja	B-PER	-	both
+2	i	O	-	-
+3	afrohet	O	-	-
+4	edhe	O	-	-
+5	më	O	-	-
+6	tepër	O	-	-
+7	nënës	O	-	-
+8	dhe	O	-	-
+9	ngjitet	O	-	-
+10	për	O	-	-
+11	të	O	-	-
+12	:	O	-	-
+13	dëshiron	O	-	-
+14	të	O	-	-
+15	jetë	O	-	-
+16	e	O	-	-
+17	sigurt	O	-	-
+18	si	O	-	-
+19	kur	O	-	-
+20	ishte	O	-	-
+21	në	O	-	-
+22	barkun	O	-	-
+23	e	O	-	-
+24	saj	O	-	-
+25	!	O	-	-
+
+# sent_id = STAF__45
+# text = Në rastin tim kjo nuk paraqet rëndësi .
+1	Në	O	-	-
+2	rastin	O	-	-
+3	tim	O	-	-
+4	kjo	O	-	-
+5	nuk	O	-	-
+6	paraqet	O	-	-
+7	rëndësi	O	-	-
+8	.	O	-	-
+
+# sent_id = STAF__128
+# text = Sirenat ?
+1	Sirenat	O	-	-
+2	?	O	-	-
+
+# sent_id = STAF__117
+# text = Është i bukur , mendoi gjenerali , tek vështronte vjedhurazi profilin e ngurtë dhe të palëvizshëm të tjetrit .
+1	Është	O	-	-
+2	i	O	-	-
+3	bukur	O	-	-
+4	,	O	-	-
+5	mendoi	O	-	-
+6	gjenerali	O	-	-
+7	,	O	-	-
+8	tek	O	-	-
+9	vështronte	O	-	-
+10	vjedhurazi	O	-	-
+11	profilin	O	-	-
+12	e	O	-	-
+13	ngurtë	O	-	-
+14	dhe	O	-	-
+15	të	O	-	-
+16	palëvizshëm	O	-	-
+17	të	O	-	-
+18	tjetrit	O	-	-
+19	.	O	-	-
+
+# sent_id = STAF__167
+# text = Kush i ka thënë ?
+1	Kush	O	-	-
+2	i	O	-	-
+3	ka	O	-	-
+4	thënë	O	-	-
+5	?	O	-	-
+
+# sent_id = STAF__73
+# text = Vetvetiu ngrita dorën , i preka pa mundur të kuptoja asgjë , si ndodhesha këtu e për ç' arsye me kokë të fashuar .
+1	Vetvetiu	O	-	-
+2	ngrita	O	-	-
+3	dorën	O	-	-
+4	,	O	-	-
+5	i	O	-	-
+6	preka	O	-	-
+7	pa	O	-	-
+8	mundur	O	-	-
+9	të	O	-	-
+10	kuptoja	O	-	-
+11	asgjë	O	-	-
+12	,	O	-	-
+13	si	O	-	-
+14	ndodhesha	O	-	-
+15	këtu	O	-	-
+16	e	O	-	-
+17	për	O	-	-
+18	ç'	O	-	-
+19	arsye	O	-	-
+20	me	O	-	-
+21	kokë	O	-	-
+22	të	O	-	-
+23	fashuar	O	-	-
+24	.	O	-	-
+
+# sent_id = STAF__194
+# text = – Shpirti im nuk rri vetëm në trupin tim : shpirti im bredh nëpër tokë dhe nëpër qiell .
+1	–	O	-	-
+2	Shpirti	O	-	-
+3	im	O	-	-
+4	nuk	O	-	-
+5	rri	O	-	-
+6	vetëm	O	-	-
+7	në	O	-	-
+8	trupin	O	-	-
+9	tim	O	-	-
+10	:	O	-	-
+11	shpirti	O	-	-
+12	im	O	-	-
+13	bredh	O	-	-
+14	nëpër	O	-	-
+15	tokë	O	-	-
+16	dhe	O	-	-
+17	nëpër	O	-	-
+18	qiell	O	-	-
+19	.	O	-	-
+
+# sent_id = STAF__11
+# text = Arsyeja është më praktike : kur kërkon të u thuash të tjerëve diçka , me një fjalë të u harxhosh gjënë më të çmuar , kohën , ka të ngjarë që me naivitetin tënd , mbase me budallallëkun , të i mërzitësh .
+1	Arsyeja	O	-	-
+2	është	O	-	-
+3	më	O	-	-
+4	praktike	O	-	-
+5	:	O	-	-
+6	kur	O	-	-
+7	kërkon	O	-	-
+8	të	O	-	-
+9	u	O	-	-
+10	thuash	O	-	-
+11	të	O	-	-
+12	tjerëve	O	-	-
+13	diçka	O	-	-
+14	,	O	-	-
+15	me	O	-	-
+16	një	O	-	-
+17	fjalë	O	-	-
+18	të	O	-	-
+19	u	O	-	-
+20	harxhosh	O	-	-
+21	gjënë	O	-	-
+22	më	O	-	-
+23	të	O	-	-
+24	çmuar	O	-	-
+25	,	O	-	-
+26	kohën	O	-	-
+27	,	O	-	-
+28	ka	O	-	-
+29	të	O	-	-
+30	ngjarë	O	-	-
+31	që	O	-	-
+32	me	O	-	-
+33	naivitetin	O	-	-
+34	tënd	O	-	-
+35	,	O	-	-
+36	mbase	O	-	-
+37	me	O	-	-
+38	budallallëkun	O	-	-
+39	,	O	-	-
+40	të	O	-	-
+41	i	O	-	-
+42	mërzitësh	O	-	-
+43	.	O	-	-
+
+# sent_id = STAF__61
+# text = Qëllimi i kësaj paranteze nuk është thjesht të hedh poshtë çdo përfytyrim të gabuar tradicional që ka të ngjarë të krijojë fjala njerkë .
+1	Qëllimi	O	-	-
+2	i	O	-	-
+3	kësaj	O	-	-
+4	paranteze	O	-	-
+5	nuk	O	-	-
+6	është	O	-	-
+7	thjesht	O	-	-
+8	të	O	-	-
+9	hedh	O	-	-
+10	poshtë	O	-	-
+11	çdo	O	-	-
+12	përfytyrim	O	-	-
+13	të	O	-	-
+14	gabuar	O	-	-
+15	tradicional	O	-	-
+16	që	O	-	-
+17	ka	O	-	-
+18	të	O	-	-
+19	ngjarë	O	-	-
+20	të	O	-	-
+21	krijojë	O	-	-
+22	fjala	O	-	-
+23	njerkë	O	-	-
+24	.	O	-	-
+
+# sent_id = STAF__139
+# text = Komshiu i mallkuar quhej Vedat , si ai këngëtari , por me mbiemër të ndryshëm , kurse komshiun e shkretë mbajeni mend me emrin Ernest ( tani , meqë mbiemrin tim e vutë si deshët , bëni të njëjtën gjë edhe me komshinjtë e mi ; e sigurt që asnjërit s' do i mbetet qejfi ) .
+1	Komshiu	O	-	-
+2	i	O	-	-
+3	mallkuar	O	-	-
+4	quhej	O	-	-
+5	Vedat	B-PER	-	both
+6	,	O	-	-
+7	si	O	-	-
+8	ai	O	-	-
+9	këngëtari	O	-	-
+10	,	O	-	-
+11	por	O	-	-
+12	me	O	-	-
+13	mbiemër	O	-	-
+14	të	O	-	-
+15	ndryshëm	O	-	-
+16	,	O	-	-
+17	kurse	O	-	-
+18	komshiun	O	-	-
+19	e	O	-	-
+20	shkretë	O	-	-
+21	mbajeni	O	-	-
+22	mend	O	-	-
+23	me	O	-	-
+24	emrin	O	-	-
+25	Ernest	B-PER	-	both
+26	(	O	-	-
+27	tani	O	-	-
+28	,	O	-	-
+29	meqë	O	-	-
+30	mbiemrin	O	-	-
+31	tim	O	-	-
+32	e	O	-	-
+33	vutë	O	-	-
+34	si	O	-	-
+35	deshët	O	-	-
+36	,	O	-	-
+37	bëni	O	-	-
+38	të	O	-	-
+39	njëjtën	O	-	-
+40	gjë	O	-	-
+41	edhe	O	-	-
+42	me	O	-	-
+43	komshinjtë	O	-	-
+44	e	O	-	-
+45	mi	O	-	-
+46	;	O	-	-
+47	e	O	-	-
+48	sigurt	O	-	-
+49	që	O	-	-
+50	asnjërit	O	-	-
+51	s'	O	-	-
+52	do	O	-	-
+53	i	O	-	-
+54	mbetet	O	-	-
+55	qejfi	O	-	-
+56	)	O	-	-
+57	.	O	-	-
+
+# sent_id = STAF__163
+# text = Daja , për një shkak , pa asnjë arsye që unë të dija , kishte marrë mamanë nga puna dhe tani ishte duke pirë një gotë vere nga shishja që qëndronte në frigorifer dhe që e pinte , ose ai , ose mami .
+1	Daja	O	-	-
+2	,	O	-	-
+3	për	O	-	-
+4	një	O	-	-
+5	shkak	O	-	-
+6	,	O	-	-
+7	pa	O	-	-
+8	asnjë	O	-	-
+9	arsye	O	-	-
+10	që	O	-	-
+11	unë	O	-	-
+12	të	O	-	-
+13	dija	O	-	-
+14	,	O	-	-
+15	kishte	O	-	-
+16	marrë	O	-	-
+17	mamanë	O	-	-
+18	nga	O	-	-
+19	puna	O	-	-
+20	dhe	O	-	-
+21	tani	O	-	-
+22	ishte	O	-	-
+23	duke	O	-	-
+24	pirë	O	-	-
+25	një	O	-	-
+26	gotë	O	-	-
+27	vere	O	-	-
+28	nga	O	-	-
+29	shishja	O	-	-
+30	që	O	-	-
+31	qëndronte	O	-	-
+32	në	O	-	-
+33	frigorifer	O	-	-
+34	dhe	O	-	-
+35	që	O	-	-
+36	e	O	-	-
+37	pinte	O	-	-
+38	,	O	-	-
+39	ose	O	-	-
+40	ai	O	-	-
+41	,	O	-	-
+42	ose	O	-	-
+43	mami	O	-	-
+44	.	O	-	-
+
+# sent_id = STAF__98
+# text = Kur mendoj se si familja e tij u bë copë , sidomos e shoqja . . .
+1	Kur	O	-	-
+2	mendoj	O	-	-
+3	se	O	-	-
+4	si	O	-	-
+5	familja	O	-	-
+6	e	O	-	-
+7	tij	O	-	-
+8	u	O	-	-
+9	bë	O	-	-
+10	copë	O	-	-
+11	,	O	-	-
+12	sidomos	O	-	-
+13	e	O	-	-
+14	shoqja	O	-	-
+15	.	O	-	-
+16	.	O	-	-
+17	.	O	-	-
+
+# sent_id = STAF__198
+# text = Nëna çuditet pse babai nuk e qet mysafirin përjashta !
+1	Nëna	O	-	-
+2	çuditet	O	-	-
+3	pse	O	-	-
+4	babai	O	-	-
+5	nuk	O	-	-
+6	e	O	-	-
+7	qet	O	-	-
+8	mysafirin	O	-	-
+9	përjashta	O	-	-
+10	!	O	-	-
+
+# sent_id = STAF__18
+# text = Kjo më ndodh edhe në ditët e hirta , kur ngjyra e mugët e qiellit nuk përmbahet të dyndet deri në skutat më të thella të dhomës ;
+1	Kjo	O	-	-
+2	më	O	-	-
+3	ndodh	O	-	-
+4	edhe	O	-	-
+5	në	O	-	-
+6	ditët	O	-	-
+7	e	O	-	-
+8	hirta	O	-	-
+9	,	O	-	-
+10	kur	O	-	-
+11	ngjyra	O	-	-
+12	e	O	-	-
+13	mugët	O	-	-
+14	e	O	-	-
+15	qiellit	O	-	-
+16	nuk	O	-	-
+17	përmbahet	O	-	-
+18	të	O	-	-
+19	dyndet	O	-	-
+20	deri	O	-	-
+21	në	O	-	-
+22	skutat	O	-	-
+23	më	O	-	-
+24	të	O	-	-
+25	thella	O	-	-
+26	të	O	-	-
+27	dhomës	O	-	-
+28	;	O	-	-
+
+# sent_id = STAF__52
+# text = E kam fjalën për shtëpinë e re , koordinatat e së cilës dëshiroj të i mbaj të fshehura .
+1	E	O	-	-
+2	kam	O	-	-
+3	fjalën	O	-	-
+4	për	O	-	-
+5	shtëpinë	O	-	-
+6	e	O	-	-
+7	re	O	-	-
+8	,	O	-	-
+9	koordinatat	O	-	-
+10	e	O	-	-
+11	së	O	-	-
+12	cilës	O	-	-
+13	dëshiroj	O	-	-
+14	të	O	-	-
+15	i	O	-	-
+16	mbaj	O	-	-
+17	të	O	-	-
+18	fshehura	O	-	-
+19	.	O	-	-
+
+# sent_id = STAF__93
+# text = Kemi kaq kohë përpara .
+1	Kemi	O	-	-
+2	kaq	O	-	-
+3	kohë	O	-	-
+4	përpara	O	-	-
+5	.	O	-	-
+
+# sent_id = STAF__68
+# text = I gjithë trupi më therte .
+1	I	O	-	-
+2	gjithë	O	-	-
+3	trupi	O	-	-
+4	më	O	-	-
+5	therte	O	-	-
+6	.	O	-	-
+
+# sent_id = STAF__49
+# text = Por më duket se jam shumë i kthjellët .
+1	Por	O	-	-
+2	më	O	-	-
+3	duket	O	-	-
+4	se	O	-	-
+5	jam	O	-	-
+6	shumë	O	-	-
+7	i	O	-	-
+8	kthjellët	O	-	-
+9	.	O	-	-
+
+# sent_id = STAF__39
+# text = Më rrethojnë dy gjëra , përkujdesjet dhe heshtja .
+1	Më	O	-	-
+2	rrethojnë	O	-	-
+3	dy	O	-	-
+4	gjëra	O	-	-
+5	,	O	-	-
+6	përkujdesjet	O	-	-
+7	dhe	O	-	-
+8	heshtja	O	-	-
+9	.	O	-	-
+
+# sent_id = STAF__182
+# text = Vetëm edhe në varr mund të jesh aq i sigurt !
+1	Vetëm	O	-	-
+2	edhe	O	-	-
+3	në	O	-	-
+4	varr	O	-	-
+5	mund	O	-	-
+6	të	O	-	-
+7	jesh	O	-	-
+8	aq	O	-	-
+9	i	O	-	-
+10	sigurt	O	-	-
+11	!	O	-	-
+
+# sent_id = STAF__53
+# text = Nja shtatë - tetë muaj më parë ne u grindëm keq , dua të them unë dhe im atë .
+1	Nja	O	-	-
+2	shtatë	O	-	-
+3	-	O	-	-
+4	tetë	O	-	-
+5	muaj	O	-	-
+6	më	O	-	-
+7	parë	O	-	-
+8	ne	O	-	-
+9	u	O	-	-
+10	grindëm	O	-	-
+11	keq	O	-	-
+12	,	O	-	-
+13	dua	O	-	-
+14	të	O	-	-
+15	them	O	-	-
+16	unë	O	-	-
+17	dhe	O	-	-
+18	im	O	-	-
+19	atë	O	-	-
+20	.	O	-	-
+
+# sent_id = STAF__7
+# text = Ky lajm më u duk se e gjallëroi kapedanin , se kur u largua komisari , ai tha nëpër dhëmbë :
+1	Ky	O	-	-
+2	lajm	O	-	-
+3	më	O	-	-
+4	u	O	-	-
+5	duk	O	-	-
+6	se	O	-	-
+7	e	O	-	-
+8	gjallëroi	O	-	-
+9	kapedanin	O	-	-
+10	,	O	-	-
+11	se	O	-	-
+12	kur	O	-	-
+13	u	O	-	-
+14	largua	O	-	-
+15	komisari	O	-	-
+16	,	O	-	-
+17	ai	O	-	-
+18	tha	O	-	-
+19	nëpër	O	-	-
+20	dhëmbë	O	-	-
+21	:	O	-	-
+
+# sent_id = STAF__199_1
+# text = Mysafiri tha çka nuk guxon kush të dëgjojë këtu !
+1	Mysafiri	O	-	-
+2	tha	O	-	-
+3	çka	O	-	-
+4	nuk	O	-	-
+5	guxon	O	-	-
+6	kush	O	-	-
+7	të	O	-	-
+8	dëgjojë	O	-	-
+9	këtu	O	-	-
+10	!	O	-	-
+
+# sent_id = STAF__31
+# text = Dua vetëm të thyej ndonjë xham .
+1	Dua	O	-	-
+2	vetëm	O	-	-
+3	të	O	-	-
+4	thyej	O	-	-
+5	ndonjë	O	-	-
+6	xham	O	-	-
+7	.	O	-	-
+
+# sent_id = STAF__32
+# text = Pastaj të nxjerr kokën në dritare e të i jap ulërimës .
+1	Pastaj	O	-	-
+2	të	O	-	-
+3	nxjerr	O	-	-
+4	kokën	O	-	-
+5	në	O	-	-
+6	dritare	O	-	-
+7	e	O	-	-
+8	të	O	-	-
+9	i	O	-	-
+10	jap	O	-	-
+11	ulërimës	O	-	-
+12	.	O	-	-
+
+# sent_id = STAF__135
+# text = Na beso : të gjitha joshjeve , nëse do të u shmangesh , u gjendet dermani .
+1	Na	O	-	-
+2	beso	O	-	-
+3	:	O	-	-
+4	të	O	-	-
+5	gjitha	O	-	-
+6	joshjeve	O	-	-
+7	,	O	-	-
+8	nëse	O	-	-
+9	do	O	-	-
+10	të	O	-	-
+11	u	O	-	-
+12	shmangesh	O	-	-
+13	,	O	-	-
+14	u	O	-	-
+15	gjendet	O	-	-
+16	dermani	O	-	-
+17	.	O	-	-
+
+# sent_id = STAF__81
+# text = Sikur të mos ishte fillimi i vjeshtës , çdo njeriu tjetër , përveç gjeneralit të porsaardhur , do të i dukej ky shi monoton një përkim i trishtuar .
+1	Sikur	O	-	-
+2	të	O	-	-
+3	mos	O	-	-
+4	ishte	O	-	-
+5	fillimi	O	-	-
+6	i	O	-	-
+7	vjeshtës	O	-	-
+8	,	O	-	-
+9	çdo	O	-	-
+10	njeriu	O	-	-
+11	tjetër	O	-	-
+12	,	O	-	-
+13	përveç	O	-	-
+14	gjeneralit	O	-	-
+15	të	O	-	-
+16	porsaardhur	O	-	-
+17	,	O	-	-
+18	do	O	-	-
+19	të	O	-	-
+20	i	O	-	-
+21	dukej	O	-	-
+22	ky	O	-	-
+23	shi	O	-	-
+24	monoton	O	-	-
+25	një	O	-	-
+26	përkim	O	-	-
+27	i	O	-	-
+28	trishtuar	O	-	-
+29	.	O	-	-
+
+# sent_id = STAF__183
+# text = Krahasim djallëzor !
+1	Krahasim	O	-	-
+2	djallëzor	O	-	-
+3	!	O	-	-
+
+# sent_id = STAF__75
+# text = Ndodhesha diku tjetër ku , veç pikturave , çdo gjë ishte e huaj , po të mos përmend fytyrën e Dizit .
+1	Ndodhesha	O	-	-
+2	diku	O	-	-
+3	tjetër	O	-	-
+4	ku	O	-	-
+5	,	O	-	-
+6	veç	O	-	-
+7	pikturave	O	-	-
+8	,	O	-	-
+9	çdo	O	-	-
+10	gjë	O	-	-
+11	ishte	O	-	-
+12	e	O	-	-
+13	huaj	O	-	-
+14	,	O	-	-
+15	po	O	-	-
+16	të	O	-	-
+17	mos	O	-	-
+18	përmend	O	-	-
+19	fytyrën	O	-	-
+20	e	O	-	-
+21	Dizit	B-PER	-	both
+22	.	O	-	-
+
+# sent_id = STAF__134
+# text = Siç bante dikur i urti Odise .
+1	Siç	O	-	-
+2	bante	O	-	-
+3	dikur	O	-	-
+4	i	O	-	-
+5	urti	O	-	-
+6	Odise	B-PER	-	both
+7	.	O	-	-
+
+# sent_id = STAF__132
+# text = Sirenave edhe u gjendet dermani .
+1	Sirenave	O	-	-
+2	edhe	O	-	-
+3	u	O	-	-
+4	gjendet	O	-	-
+5	dermani	O	-	-
+6	.	O	-	-
+
+# sent_id = STAF__23
+# text = Jam përpjekur shpesh të i gjej një domethënie , por askush nuk ishte në gjendje të më e shpjegonte .
+1	Jam	O	-	-
+2	përpjekur	O	-	-
+3	shpesh	O	-	-
+4	të	O	-	-
+5	i	O	-	-
+6	gjej	O	-	-
+7	një	O	-	-
+8	domethënie	O	-	-
+9	,	O	-	-
+10	por	O	-	-
+11	askush	O	-	-
+12	nuk	O	-	-
+13	ishte	O	-	-
+14	në	O	-	-
+15	gjendje	O	-	-
+16	të	O	-	-
+17	më	O	-	-
+18	e	O	-	-
+19	shpjegonte	O	-	-
+20	.	O	-	-
+
+# sent_id = STAF__142
+# text = – Diçka simbolike , sigurisht , por që shpresoj të të ndihmojë sado pak në këto ditë të para .
+1	–	O	-	-
+2	Diçka	O	-	-
+3	simbolike	O	-	-
+4	,	O	-	-
+5	sigurisht	O	-	-
+6	,	O	-	-
+7	por	O	-	-
+8	që	O	-	-
+9	shpresoj	O	-	-
+10	të	O	-	-
+11	të	O	-	-
+12	ndihmojë	O	-	-
+13	sado	O	-	-
+14	pak	O	-	-
+15	në	O	-	-
+16	këto	O	-	-
+17	ditë	O	-	-
+18	të	O	-	-
+19	para	O	-	-
+20	.	O	-	-
+
+# sent_id = STAF__38
+# text = Siç mbetet një mizë në fijet e merimangës .
+1	Siç	O	-	-
+2	mbetet	O	-	-
+3	një	O	-	-
+4	mizë	O	-	-
+5	në	O	-	-
+6	fijet	O	-	-
+7	e	O	-	-
+8	merimangës	O	-	-
+9	.	O	-	-
+
+# sent_id = STAF__122
+# text = Edhe nëse ndihesh i lodhun për vdekje e gjymtyrët nuk të binden .
+1	Edhe	O	-	-
+2	nëse	O	-	-
+3	ndihesh	O	-	-
+4	i	O	-	-
+5	lodhun	O	-	-
+6	për	O	-	-
+7	vdekje	O	-	-
+8	e	O	-	-
+9	gjymtyrët	O	-	-
+10	nuk	O	-	-
+11	të	O	-	-
+12	binden	O	-	-
+13	.	O	-	-
+
+# sent_id = STAF__29
+# text = Mbase kështu ka qenë gjithmonë , në çdo kohë , në jetë të jetëve dhe duke bërë këtë pohim unë përsëris diçka të stërnjohur .
+1	Mbase	O	-	-
+2	kështu	O	-	-
+3	ka	O	-	-
+4	qenë	O	-	-
+5	gjithmonë	O	-	-
+6	,	O	-	-
+7	në	O	-	-
+8	çdo	O	-	-
+9	kohë	O	-	-
+10	,	O	-	-
+11	në	O	-	-
+12	jetë	O	-	-
+13	të	O	-	-
+14	jetëve	O	-	-
+15	dhe	O	-	-
+16	duke	O	-	-
+17	bërë	O	-	-
+18	këtë	O	-	-
+19	pohim	O	-	-
+20	unë	O	-	-
+21	përsëris	O	-	-
+22	diçka	O	-	-
+23	të	O	-	-
+24	stërnjohur	O	-	-
+25	.	O	-	-
+
+# sent_id = STAF__3
+# text = Një dhëmb të mirë do të e hajë sot kapedani unë .
+1	Një	O	-	-
+2	dhëmb	O	-	-
+3	të	O	-	-
+4	mirë	O	-	-
+5	do	O	-	-
+6	të	O	-	-
+7	e	O	-	-
+8	hajë	O	-	-
+9	sot	O	-	-
+10	kapedani	O	-	-
+11	unë	O	-	-
+12	.	O	-	-
+
+# sent_id = STAF__67
+# text = U shfaq të më kujtonte mëkatin tim , për pasojë ndëshkimin tim .
+1	U	O	-	-
+2	shfaq	O	-	-
+3	të	O	-	-
+4	më	O	-	-
+5	kujtonte	O	-	-
+6	mëkatin	O	-	-
+7	tim	O	-	-
+8	,	O	-	-
+9	për	O	-	-
+10	pasojë	O	-	-
+11	ndëshkimin	O	-	-
+12	tim	O	-	-
+13	.	O	-	-
+
+# sent_id = STAF__173
+# text = Mbetemi pa gojë !
+1	Mbetemi	O	-	-
+2	pa	O	-	-
+3	gojë	O	-	-
+4	!	O	-	-
+
+# sent_id = STAF__103
+# text = Dhe shkaku ishte se atij i ishte dukur gjithmonë se misioni i tij mund të kryhej vetëm në shi .
+1	Dhe	O	-	-
+2	shkaku	O	-	-
+3	ishte	O	-	-
+4	se	O	-	-
+5	atij	O	-	-
+6	i	O	-	-
+7	ishte	O	-	-
+8	dukur	O	-	-
+9	gjithmonë	O	-	-
+10	se	O	-	-
+11	misioni	O	-	-
+12	i	O	-	-
+13	tij	O	-	-
+14	mund	O	-	-
+15	të	O	-	-
+16	kryhej	O	-	-
+17	vetëm	O	-	-
+18	në	O	-	-
+19	shi	O	-	-
+20	.	O	-	-
+
+# sent_id = STAF__109
+# text = Edhe në holl kalonin vazhdimisht njerëz .
+1	Edhe	O	-	-
+2	në	O	-	-
+3	holl	O	-	-
+4	kalonin	O	-	-
+5	vazhdimisht	O	-	-
+6	njerëz	O	-	-
+7	.	O	-	-
+
+# sent_id = STAF__24
+# text = Sëmundjen e saj , kur , siç thashë , më u shfaq Hadi , Marga më e bëri të ditur në rrethana aspak dinjitoze për mua .
+1	Sëmundjen	O	-	-
+2	e	O	-	-
+3	saj	O	-	-
+4	,	O	-	-
+5	kur	O	-	-
+6	,	O	-	-
+7	siç	O	-	-
+8	thashë	O	-	-
+9	,	O	-	-
+10	më	O	-	-
+11	u	O	-	-
+12	shfaq	O	-	-
+13	Hadi	B-PER	-	both
+14	,	O	-	-
+15	Marga	B-PER	-	both
+16	më	O	-	-
+17	e	O	-	-
+18	bëri	O	-	-
+19	të	O	-	-
+20	ditur	O	-	-
+21	në	O	-	-
+22	rrethana	O	-	-
+23	aspak	O	-	-
+24	dinjitoze	O	-	-
+25	për	O	-	-
+26	mua	O	-	-
+27	.	O	-	-
+
+# sent_id = STAF__199_2
+# text = Dëgjojmë ofshamën e babait , një aso ofshame që ishim mësuar të dëgjonim vetëm kur nuk ishte në gjendje të u e gjente as fillin , as fundin punëve .
+1	Dëgjojmë	O	-	-
+2	ofshamën	O	-	-
+3	e	O	-	-
+4	babait	O	-	-
+5	,	O	-	-
+6	një	O	-	-
+7	aso	O	-	-
+8	ofshame	O	-	-
+9	që	O	-	-
+10	ishim	O	-	-
+11	mësuar	O	-	-
+12	të	O	-	-
+13	dëgjonim	O	-	-
+14	vetëm	O	-	-
+15	kur	O	-	-
+16	nuk	O	-	-
+17	ishte	O	-	-
+18	në	O	-	-
+19	gjendje	O	-	-
+20	të	O	-	-
+21	u	O	-	-
+22	e	O	-	-
+23	gjente	O	-	-
+24	as	O	-	-
+25	fillin	O	-	-
+26	,	O	-	-
+27	as	O	-	-
+28	fundin	O	-	-
+29	punëve	O	-	-
+30	.	O	-	-
+
+# sent_id = STAF__59
+# text = Në këtë pikë e shoh të nevojshme të hap parantezën e parë .
+1	Në	O	-	-
+2	këtë	O	-	-
+3	pikë	O	-	-
+4	e	O	-	-
+5	shoh	O	-	-
+6	të	O	-	-
+7	nevojshme	O	-	-
+8	të	O	-	-
+9	hap	O	-	-
+10	parantezën	O	-	-
+11	e	O	-	-
+12	parë	O	-	-
+13	.	O	-	-
+
+# sent_id = STAF__111
+# text = - Mbaroi , më në fund , edhe turneu i parë , - tha gjenerali .
+1	-	O	-	-
+2	Mbaroi	O	-	-
+3	,	O	-	-
+4	më	O	-	-
+5	në	O	-	-
+6	fund	O	-	-
+7	,	O	-	-
+8	edhe	O	-	-
+9	turneu	O	-	-
+10	i	O	-	-
+11	parë	O	-	-
+12	,	O	-	-
+13	-	O	-	-
+14	tha	O	-	-
+15	gjenerali	O	-	-
+16	.	O	-	-
+
+# sent_id = STAF__187
+# text = Kush të ka thënë ?
+1	Kush	O	-	-
+2	të	O	-	-
+3	ka	O	-	-
+4	thënë	O	-	-
+5	?	O	-	-
+
+# sent_id = STAF__195
+# text = Kur është në tokë sheh ç' bëhet në qiell – dhe dorën e djathtë e çon drejt qiellit , e kur është në qiell sheh ç' bëhet në tokë – dhe dorën e majtë e kthen drejt tokës , duke e prekur me të dyshemenë .
+1	Kur	O	-	-
+2	është	O	-	-
+3	në	O	-	-
+4	tokë	O	-	-
+5	sheh	O	-	-
+6	ç'	O	-	-
+7	bëhet	O	-	-
+8	në	O	-	-
+9	qiell	O	-	-
+10	–	O	-	-
+11	dhe	O	-	-
+12	dorën	O	-	-
+13	e	O	-	-
+14	djathtë	O	-	-
+15	e	O	-	-
+16	çon	O	-	-
+17	drejt	O	-	-
+18	qiellit	O	-	-
+19	,	O	-	-
+20	e	O	-	-
+21	kur	O	-	-
+22	është	O	-	-
+23	në	O	-	-
+24	qiell	O	-	-
+25	sheh	O	-	-
+26	ç'	O	-	-
+27	bëhet	O	-	-
+28	në	O	-	-
+29	tokë	O	-	-
+30	–	O	-	-
+31	dhe	O	-	-
+32	dorën	O	-	-
+33	e	O	-	-
+34	majtë	O	-	-
+35	e	O	-	-
+36	kthen	O	-	-
+37	drejt	O	-	-
+38	tokës	O	-	-
+39	,	O	-	-
+40	duke	O	-	-
+41	e	O	-	-
+42	prekur	O	-	-
+43	me	O	-	-
+44	të	O	-	-
+45	dyshemenë	O	-	-
+46	.	O	-	-
+
+# sent_id = STAF__22
+# text = Të e djegim njëherë , pa tym të vejë !
+1	Të	O	-	-
+2	e	O	-	-
+3	djegim	O	-	-
+4	njëherë	O	-	-
+5	,	O	-	-
+6	pa	O	-	-
+7	tym	O	-	-
+8	të	O	-	-
+9	vejë	O	-	-
+10	!	O	-	-
+
+# sent_id = STAF__34
+# text = Më bën të ndihem qysh në fillim i humbur sepse pa dashje , qysh në fillim , po krijoj një ide të gabuar rreth vetes .
+1	Më	O	-	-
+2	bën	O	-	-
+3	të	O	-	-
+4	ndihem	O	-	-
+5	qysh	O	-	-
+6	në	O	-	-
+7	fillim	O	-	-
+8	i	O	-	-
+9	humbur	O	-	-
+10	sepse	O	-	-
+11	pa	O	-	-
+12	dashje	O	-	-
+13	,	O	-	-
+14	qysh	O	-	-
+15	në	O	-	-
+16	fillim	O	-	-
+17	,	O	-	-
+18	po	O	-	-
+19	krijoj	O	-	-
+20	një	O	-	-
+21	ide	O	-	-
+22	të	O	-	-
+23	gabuar	O	-	-
+24	rreth	O	-	-
+25	vetes	O	-	-
+26	.	O	-	-
+
+# sent_id = STAF__87
+# text = Ç' të ketë pasur vallë midis tyre ?
+1	Ç'	O	-	-
+2	të	O	-	-
+3	ketë	O	-	-
+4	pasur	O	-	-
+5	vallë	O	-	-
+6	midis	O	-	-
+7	tyre	O	-	-
+8	?	O	-	-
+
+# sent_id = STAF__184_2
+# text = Kënd na e ka çuar Zoti në shtëpi ? !
+1	Kënd	O	-	-
+2	na	O	-	-
+3	e	O	-	-
+4	ka	O	-	-
+5	çuar	O	-	-
+6	Zoti	B-PER	-	both
+7	në	O	-	-
+8	shtëpi	O	-	-
+9	?	O	-	-
+10	!	O	-	-
+
+# sent_id = STAF__125
+# text = Edhe nëse bora bahet e dashtun prosi prhni i nanës .
+1	Edhe	O	-	-
+2	nëse	O	-	-
+3	bora	O	-	-
+4	bahet	O	-	-
+5	e	O	-	-
+6	dashtun	O	-	-
+7	prosi	O	-	-
+8	prhni	O	-	-
+9	i	O	-	-
+10	nanës	O	-	-
+11	.	O	-	-
+
+# sent_id = STAF__30
+# text = Më vjen keq , qëllimi im nuk është të mërzis askënd .
+1	Më	O	-	-
+2	vjen	O	-	-
+3	keq	O	-	-
+4	,	O	-	-
+5	qëllimi	O	-	-
+6	im	O	-	-
+7	nuk	O	-	-
+8	është	O	-	-
+9	të	O	-	-
+10	mërzis	O	-	-
+11	askënd	O	-	-
+12	.	O	-	-
+
+# sent_id = STAF__191
+# text = – E si e di atëherë ?
+1	–	O	-	-
+2	E	O	-	-
+3	si	O	-	-
+4	e	O	-	-
+5	di	O	-	-
+6	atëherë	O	-	-
+7	?	O	-	-
+
+# sent_id = STAF__151
+# text = Ish gruaja e tij dhe ai pasqyroheshin në aktivitete të ndryshme shtëpiake .
+1	Ish	O	-	-
+2	gruaja	O	-	-
+3	e	O	-	-
+4	tij	O	-	-
+5	dhe	O	-	-
+6	ai	O	-	-
+7	pasqyroheshin	O	-	-
+8	në	O	-	-
+9	aktivitete	O	-	-
+10	të	O	-	-
+11	ndryshme	O	-	-
+12	shtëpiake	O	-	-
+13	.	O	-	-
+
+# sent_id = STAF__176
+# text = Emër shumë i bukur dhe shumë i kuptimshëm ?
+1	Emër	O	-	-
+2	shumë	O	-	-
+3	i	O	-	-
+4	bukur	O	-	-
+5	dhe	O	-	-
+6	shumë	O	-	-
+7	i	O	-	-
+8	kuptimshëm	O	-	-
+9	?	O	-	-
+
